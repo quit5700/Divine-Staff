@@ -1,0 +1,13 @@
+{
+  "item.divine_staff.divine_staff": "Bastón divino",
+  "message.divine_staff.mode_selected": "Modo actual: modo %s",
+  "message.divine_staff.empty_mode": "El modo actual no tiene plantilla de munición",
+  "message.divine_staff.missing_ammo": "No hay munición coincidente en el inventario",
+  "screen.divine_staff.title": "Ajustes del bastón divino",
+  "screen.divine_staff.mode": "Modo %s",
+  "screen.divine_staff.delete": "Eliminar modo vacío",
+  "screen.divine_staff.inventory": "Inventario del jugador",
+  "screen.divine_staff.confirm_title": "Bloquear objeto permanentemente",
+  "screen.divine_staff.confirm_message": "Después de insertarlo, no se podrá retirar ni sustituir. ¿Confirmar?",
+  "screen.divine_staff.mode_menu": "Men? de selecci?n de modo"
+}

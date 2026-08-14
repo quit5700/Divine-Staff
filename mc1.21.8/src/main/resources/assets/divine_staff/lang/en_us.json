@@ -1,0 +1,13 @@
+{
+  "item.divine_staff.divine_staff": "Divine Staff",
+  "message.divine_staff.mode_selected": "Current mode: Mode %s",
+  "message.divine_staff.empty_mode": "The current mode has no ammunition template",
+  "message.divine_staff.missing_ammo": "No matching ammunition in inventory",
+  "screen.divine_staff.title": "Divine Staff Settings",
+  "screen.divine_staff.mode": "Mode %s",
+  "screen.divine_staff.delete": "Delete Empty Mode",
+  "screen.divine_staff.inventory": "Player Inventory",
+  "screen.divine_staff.confirm_title": "Permanently Lock Item",
+  "screen.divine_staff.confirm_message": "This item cannot be removed or replaced after insertion. Confirm?",
+  "screen.divine_staff.mode_menu": "Mode selection menu"
+}

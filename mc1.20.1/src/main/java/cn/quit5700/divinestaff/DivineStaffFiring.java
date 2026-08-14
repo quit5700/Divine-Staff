@@ -1,0 +1,110 @@
+package cn.quit5700.divinestaff;
+
+import net.minecraft.network.chat.Component;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.world.entity.item.PrimedTnt;
+import net.minecraft.world.entity.projectile.FireworkRocketEntity;
+import net.minecraft.world.entity.projectile.Projectile;
+import net.minecraft.world.entity.projectile.AbstractArrow;
+import net.minecraft.world.entity.projectile.ThrownEnderpearl;
+import net.minecraft.world.entity.projectile.ThrownPotion;
+import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.item.ArrowItem;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.ArmorItem;
+import net.minecraft.world.item.DiggerItem;
+import net.minecraft.world.item.SwordItem;
+import net.minecraft.world.level.GameRules;
+
+public final class DivineStaffFiring {
+    private DivineStaffFiring() {}
+
+    public static void fire(ServerPlayer player, int requested) {
+        ItemStack staff = player.getMainHandItem().is(DivineStaffMod.DIVINE_STAFF)
+                ? player.getMainHandItem() : player.getOffhandItem();
+        if (player.getCooldowns().isOnCooldown(staff.getItem())) return;
+        ItemStack template = DivineStaffData.selectedTemplate(staff);
+        if (template.isEmpty()) {
+            player.displayClientMessage(Component.translatable("message.divine_staff.empty_mode"), true);
+            return;
+        }
+        int available = player.isCreative() ? requested : countMatching(player, template);
+        int shots = Math.min(requested, available);
+        if (shots <= 0) {
+            player.displayClientMessage(Component.translatable("message.divine_staff.missing_ammo"), true);
+            return;
+        }
+        ServerLevel level = player.serverLevel();
+        int fired = 0;
+        for (int i = 0; i < shots; i++) {
+            float yawOffset = shots == 3 ? (i - 1) * 5.0F : 0.0F;
+            if (spawn(level, player, staff, template, yawOffset)) fired++;
+        }
+        if (fired == 0) return;
+        if (!player.isCreative()) consumeMatching(player, template, fired);
+        player.getCooldowns().addCooldown(staff.getItem(), requested == 3 || template.is(Items.TNT) || template.is(Items.LAVA_BUCKET) ? 20 : 5);
+        level.playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.ARROW_SHOOT, SoundSource.PLAYERS, 1.0F, 1.0F);
+    }
+
+    private static boolean spawn(ServerLevel level, ServerPlayer player, ItemStack staff, ItemStack template, float yawOffset) {
+        Projectile projectile;
+        if (template.getItem() instanceof ArrowItem arrowItem) {
+            AbstractArrow arrow = arrowItem.createArrow(level, template.copyWithCount(1), player);
+            arrow.pickup = AbstractArrow.Pickup.DISALLOWED;
+            arrow.setBaseDamage(3.0D);
+            arrow.setCritArrow(true);
+            projectile = arrow;
+        } else if (template.is(Items.ENDER_PEARL)) {
+            projectile = new ThrownEnderpearl(level, player);
+            ((ThrownEnderpearl) projectile).setItem(template.copyWithCount(1));
+        } else if (template.is(Items.SPLASH_POTION) || template.is(Items.LINGERING_POTION)) {
+            projectile = new ThrownPotion(level, player);
+            ((ThrownPotion) projectile).setItem(template.copyWithCount(1));
+        } else if (template.is(Items.FIREWORK_ROCKET)) {
+            FireworkRocketEntity rocket = new FireworkRocketEntity(level, template.copyWithCount(1),
+                    player.getX(), player.getEyeY(), player.getZ(), true);
+            rocket.setOwner(player);
+            projectile = rocket;
+        } else if (template.is(Items.TNT)) {
+            PrimedTnt tnt = new PrimedTnt(level, player.getX(), player.getEyeY() - 0.1D, player.getZ(), player);
+            tnt.setFuse(80);
+            ShotDirections.Direction direction = ShotDirections.fromRotation(player.getXRot(), player.getYRot() + yawOffset, 3.0F);
+            tnt.setDeltaMovement(direction.x(), direction.y(), direction.z());
+            return level.addFreshEntity(tnt);
+        } else if (template.is(Items.WATER_BUCKET) || template.is(Items.LAVA_BUCKET)
+                || template.getItem() instanceof BlockItem || template.getItem() instanceof ArmorItem
+                || template.getItem() instanceof DiggerItem || template.getItem() instanceof SwordItem) {
+            projectile = new StaffProjectile(player, level, template);
+        } else {
+            return false;
+        }
+        projectile.shootFromRotation(player, player.getXRot(), player.getYRot() + yawOffset, 0.0F, 3.0F, 0.0F);
+        return level.addFreshEntity(projectile);
+    }
+
+    private static int countMatching(ServerPlayer player, ItemStack template) {
+        int count = 0;
+        for (int i = 0; i < player.getInventory().getContainerSize(); i++) {
+            ItemStack candidate = player.getInventory().getItem(i);
+            if (ItemStack.isSameItemSameTags(candidate, template)) count += candidate.getCount();
+        }
+        return count;
+    }
+
+    private static void consumeMatching(ServerPlayer player, ItemStack template, int amount) {
+        int remaining = amount;
+        for (int i = 0; i < player.getInventory().getContainerSize() && remaining > 0; i++) {
+            ItemStack candidate = player.getInventory().getItem(i);
+            if (!ItemStack.isSameItemSameTags(candidate, template)) continue;
+            int take = Math.min(remaining, candidate.getCount()); candidate.shrink(take); remaining -= take;
+        }
+        if (template.is(Items.WATER_BUCKET) || template.is(Items.LAVA_BUCKET)) {
+            player.getInventory().placeItemBackInInventory(new ItemStack(Items.BUCKET, amount));
+        }
+        player.getInventory().setChanged();
+    }
+}

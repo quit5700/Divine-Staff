@@ -1,0 +1,37 @@
+package cn.quit5700.divinestaff;
+
+import net.fabricmc.api.ModInitializer;
+import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
+import net.minecraft.core.Registry;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.item.CreativeModeTabs;
+import net.minecraft.world.item.Item;
+import net.fabricmc.fabric.api.event.player.AttackBlockCallback;
+import net.fabricmc.fabric.api.event.player.AttackEntityCallback;
+import net.minecraft.world.InteractionResult;
+
+public final class DivineStaffMod implements ModInitializer {
+    public static final String MOD_ID = "divine_staff";
+    public static final ResourceLocation DIVINE_STAFF_ID = ResourceLocation.fromNamespaceAndPath(MOD_ID, "divine_staff");
+    public static final Item DIVINE_STAFF = Registry.register(
+            BuiltInRegistries.ITEM,
+            DIVINE_STAFF_ID,
+            new DivineStaffItem(new Item.Properties()
+                    .setId(ResourceKey.create(Registries.ITEM, DIVINE_STAFF_ID))
+                    .stacksTo(1)));
+
+    @Override
+    public void onInitialize() {
+        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.COMBAT)
+                .register(entries -> entries.accept(DIVINE_STAFF));
+        DivineStaffEntities.initialize();
+        DivineStaffNetworking.registerServer();
+        AttackBlockCallback.EVENT.register((player, level, hand, pos, direction) ->
+                player.getItemInHand(hand).is(DIVINE_STAFF) ? InteractionResult.FAIL : InteractionResult.PASS);
+        AttackEntityCallback.EVENT.register((player, level, hand, entity, hit) ->
+                player.getItemInHand(hand).is(DIVINE_STAFF) ? InteractionResult.FAIL : InteractionResult.PASS);
+    }
+}

@@ -1,0 +1,13 @@
+{
+  "item.divine_staff.divine_staff": "神の杖",
+  "message.divine_staff.mode_selected": "現在のモード：モード%s",
+  "message.divine_staff.empty_mode": "現在のモードに弾薬テンプレートがありません",
+  "message.divine_staff.missing_ammo": "インベントリに対応する弾薬がありません",
+  "screen.divine_staff.title": "神の杖の設定",
+  "screen.divine_staff.mode": "モード%s",
+  "screen.divine_staff.delete": "空のモードを削除",
+  "screen.divine_staff.inventory": "プレイヤーインベントリ",
+  "screen.divine_staff.confirm_title": "アイテムを永久固定",
+  "screen.divine_staff.confirm_message": "挿入後は取り出しも交換もできません。よろしいですか？",
+  "screen.divine_staff.mode_menu": "?????????"
+}

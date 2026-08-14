@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "divine_staff",
+  "version": "${version}",
+  "name": "神明法杖",
+  "description": "新增一件位于武器物品栏中的神明法杖。",
+  "authors": ["quit5700"],
+  "license": "All Rights Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["cn.quit5700.divinestaff.DivineStaffMod"],
+    "client": ["cn.quit5700.divinestaff.DivineStaffClient"]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=${java_version}",
+    "fabric-api": ">=${fabric_version}"
+  }
+}

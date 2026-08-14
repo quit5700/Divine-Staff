@@ -1,0 +1,13 @@
+{
+  "item.divine_staff.divine_staff": "Göttlicher Stab",
+  "message.divine_staff.mode_selected": "Aktueller Modus: Modus %s",
+  "message.divine_staff.empty_mode": "Der aktuelle Modus hat keine Munitionsvorlage",
+  "message.divine_staff.missing_ammo": "Keine passende Munition im Inventar",
+  "screen.divine_staff.title": "Einstellungen des göttlichen Stabs",
+  "screen.divine_staff.mode": "Modus %s",
+  "screen.divine_staff.delete": "Leeren Modus löschen",
+  "screen.divine_staff.inventory": "Spielerinventar",
+  "screen.divine_staff.confirm_title": "Gegenstand dauerhaft sperren",
+  "screen.divine_staff.confirm_message": "Nach dem Einlegen kann der Gegenstand nicht entnommen oder ersetzt werden. Bestätigen?",
+  "screen.divine_staff.mode_menu": "Modusauswahlmen?"
+}

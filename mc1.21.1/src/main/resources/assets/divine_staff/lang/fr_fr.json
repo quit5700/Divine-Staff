@@ -1,0 +1,13 @@
+{
+  "item.divine_staff.divine_staff": "Bâton divin",
+  "message.divine_staff.mode_selected": "Mode actuel : mode %s",
+  "message.divine_staff.empty_mode": "Le mode actuel ne contient aucun modèle de munition",
+  "message.divine_staff.missing_ammo": "Aucune munition correspondante dans l’inventaire",
+  "screen.divine_staff.title": "Réglages du bâton divin",
+  "screen.divine_staff.mode": "Mode %s",
+  "screen.divine_staff.delete": "Supprimer le mode vide",
+  "screen.divine_staff.inventory": "Inventaire du joueur",
+  "screen.divine_staff.confirm_title": "Verrouiller définitivement l’objet",
+  "screen.divine_staff.confirm_message": "Après insertion, cet objet ne pourra être ni retiré ni remplacé. Confirmer ?",
+  "screen.divine_staff.mode_menu": "Menu de s?lection du mode"
+}

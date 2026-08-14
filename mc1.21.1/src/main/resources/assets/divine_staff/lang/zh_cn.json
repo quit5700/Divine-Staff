@@ -1,0 +1,13 @@
+{
+  "item.divine_staff.divine_staff": "神明法杖",
+  "message.divine_staff.mode_selected": "当前模式：模式%s",
+  "message.divine_staff.empty_mode": "当前模式没有弹药模板",
+  "message.divine_staff.missing_ammo": "背包中没有对应弹药",
+  "screen.divine_staff.title": "神明法杖设置",
+  "screen.divine_staff.mode": "模式%s",
+  "screen.divine_staff.delete": "删除空模式",
+  "screen.divine_staff.inventory": "玩家物品栏",
+  "screen.divine_staff.confirm_title": "永久锁定物品",
+  "screen.divine_staff.confirm_message": "放入后无法取出或替换，是否确认？",
+  "screen.divine_staff.mode_menu": "??????"
+}

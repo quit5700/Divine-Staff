@@ -1,0 +1,13 @@
+{
+  "item.divine_staff.divine_staff": "신성한 지팡이",
+  "message.divine_staff.mode_selected": "현재 모드: 모드 %s",
+  "message.divine_staff.empty_mode": "현재 모드에 탄약 견본이 없습니다",
+  "message.divine_staff.missing_ammo": "보관함에 일치하는 탄약이 없습니다",
+  "screen.divine_staff.title": "신성한 지팡이 설정",
+  "screen.divine_staff.mode": "모드 %s",
+  "screen.divine_staff.delete": "빈 모드 삭제",
+  "screen.divine_staff.inventory": "플레이어 보관함",
+  "screen.divine_staff.confirm_title": "아이템 영구 잠금",
+  "screen.divine_staff.confirm_message": "넣은 뒤에는 꺼내거나 교체할 수 없습니다. 확인하시겠습니까?",
+  "screen.divine_staff.mode_menu": "?? ?? ??"
+}
