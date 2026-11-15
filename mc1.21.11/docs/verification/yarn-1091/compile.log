@@ -1,0 +1,55 @@
+Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8
+
+> Configure project :
+Fabric Loom: 1.15.5
+
+duplicate input class net/fabricmc/fabric/mixin/gametest/server/package-info, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.27+4fc5413f3e\3eea47226a01b9de2644a099dd08130747c7ec82\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar and C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc1.21.11-1.0.9-test1\verification-libs\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar
+duplicate input class net/fabricmc/fabric/mixin/gametest/server/MainMixin, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.27+4fc5413f3e\3eea47226a01b9de2644a099dd08130747c7ec82\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar and C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc1.21.11-1.0.9-test1\verification-libs\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar
+duplicate input class net/fabricmc/fabric/mixin/gametest/package-info, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.27+4fc5413f3e\3eea47226a01b9de2644a099dd08130747c7ec82\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar and C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc1.21.11-1.0.9-test1\verification-libs\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar
+duplicate input class net/fabricmc/fabric/mixin/gametest/StructureTemplateManagerMixin, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.27+4fc5413f3e\3eea47226a01b9de2644a099dd08130747c7ec82\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar and C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc1.21.11-1.0.9-test1\verification-libs\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar
+duplicate input class net/fabricmc/fabric/mixin/gametest/RegistryDataLoaderMixin, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.27+4fc5413f3e\3eea47226a01b9de2644a099dd08130747c7ec82\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar and C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc1.21.11-1.0.9-test1\verification-libs\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar
+duplicate input class net/fabricmc/fabric/mixin/gametest/GameTestServerMixin, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.27+4fc5413f3e\3eea47226a01b9de2644a099dd08130747c7ec82\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar and C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc1.21.11-1.0.9-test1\verification-libs\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar
+duplicate input class net/fabricmc/fabric/impl/gametest/package-info, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.27+4fc5413f3e\3eea47226a01b9de2644a099dd08130747c7ec82\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar and C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc1.21.11-1.0.9-test1\verification-libs\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar
+duplicate input class net/fabricmc/fabric/impl/gametest/TestAnnotationLocator, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.27+4fc5413f3e\3eea47226a01b9de2644a099dd08130747c7ec82\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar and C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc1.21.11-1.0.9-test1\verification-libs\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar
+duplicate input class net/fabricmc/fabric/impl/gametest/TestAnnotationLocator$TestMethod, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.27+4fc5413f3e\3eea47226a01b9de2644a099dd08130747c7ec82\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar and C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc1.21.11-1.0.9-test1\verification-libs\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar
+duplicate input class net/fabricmc/fabric/impl/gametest/SavingXmlReportingTestCompletionListener, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.27+4fc5413f3e\3eea47226a01b9de2644a099dd08130747c7ec82\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar and C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc1.21.11-1.0.9-test1\verification-libs\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar
+duplicate input class net/fabricmc/fabric/impl/gametest/GameTestSystemProperties, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.27+4fc5413f3e\3eea47226a01b9de2644a099dd08130747c7ec82\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar and C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc1.21.11-1.0.9-test1\verification-libs\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar
+duplicate input class net/fabricmc/fabric/impl/gametest/FabricGameTestRunner, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.27+4fc5413f3e\3eea47226a01b9de2644a099dd08130747c7ec82\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar and C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc1.21.11-1.0.9-test1\verification-libs\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar
+duplicate input class net/fabricmc/fabric/impl/gametest/FabricGameTestModInitializer, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.27+4fc5413f3e\3eea47226a01b9de2644a099dd08130747c7ec82\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar and C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc1.21.11-1.0.9-test1\verification-libs\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar
+duplicate input class net/fabricmc/fabric/api/gametest/v1/package-info, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.27+4fc5413f3e\3eea47226a01b9de2644a099dd08130747c7ec82\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar and C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc1.21.11-1.0.9-test1\verification-libs\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar
+duplicate input class net/fabricmc/fabric/api/gametest/v1/GameTest, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.27+4fc5413f3e\3eea47226a01b9de2644a099dd08130747c7ec82\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar and C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc1.21.11-1.0.9-test1\verification-libs\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar
+duplicate input class net/fabricmc/fabric/api/gametest/v1/CustomTestMethodInvoker, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.27+4fc5413f3e\3eea47226a01b9de2644a099dd08130747c7ec82\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar and C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc1.21.11-1.0.9-test1\verification-libs\fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar
+Cannot remap modifiers because it does not exist in any of the targets [] or their parents.
+
+> Configure project :
+:remapping sources
+
+> Task :compileJava
+注: C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc1.21.11-1.0.9-test1\src\client\java\cn\quit5700\divinestaff\DivineStaffClient.java使用或覆盖了已过时的 API。
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+
+> Task :processResources
+> Task :classes
+
+> Task :compileTestmodJava
+C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc1.21.11-1.0.9-test1\src\testmod\java\cn\quit5700\divinestaff\BatchGameTests.java:17: 警告: [removal] GameTestHelper 中的 makeMockServerPlayerInLevel() 已过时, 且标记为待删除
+  var connected=h.makeMockServerPlayerInLevel();
+                 ^
+C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc1.21.11-1.0.9-test1\src\testmod\java\cn\quit5700\divinestaff\BatchGameTests.java:52: 警告: [removal] GameTestHelper 中的 makeMockServerPlayerInLevel() 已过时, 且标记为待删除
+  var p=h.makeMockServerPlayerInLevel();var w=h.spawn(EntityType.WITHER,0,2,0);w.setNoAi(true);w.setAlternativeTarget(1,p.getId());
+         ^
+C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc1.21.11-1.0.9-test1\src\testmod\java\cn\quit5700\divinestaff\YarnGameTests.java:17: 警告: [removal] GameTestHelper 中的 makeMockServerPlayerInLevel() 已过时, 且标记为待删除
+  var connected=h.makeMockServerPlayerInLevel();
+                 ^
+3 个警告
+
+[Incubating] Problems report is available at: file:///C:/Users/quit5700/Documents/mc%E6%A8%A1%E7%BB%84/%E7%A5%9E%E6%98%8E%E6%B3%95%E6%9D%96%E7%8B%AC%E7%AB%8B%E7%BB%B4%E6%8A%A4/%E7%A5%9E%E6%98%8E%E6%B3%95%E6%9D%96%E6%A8%A1%E7%BB%84/mc1.21.11-1.0.9-test1/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 1m 21s
+3 actionable tasks: 3 executed

@@ -1,0 +1,10 @@
+{
+  "minecraft": "1.21.11",
+  "unit_tests": 41,
+  "game_tests": {
+    "absent": 14,
+    "present": 14
+  },
+  "quick_build": "quick-build-1.1.9-test18-mc1.21.11-fabric.jar",
+  "client_visual_acceptance": "待用户实测"
+}

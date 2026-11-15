@@ -1,0 +1,161 @@
+Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8
+
+> Configure project :
+Fabric Loom: 1.15.5
+
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :compileTestmodJava UP-TO-DATE
+> Task :generateLog4jConfig UP-TO-DATE
+> Task :generateDLIConfig UP-TO-DATE
+> Task :configureLaunch UP-TO-DATE
+> Task :processTestmodResources UP-TO-DATE
+> Task :testmodClasses UP-TO-DATE
+
+> Task :runGameTest
+Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8
+[23:15:49] [main/INFO] (FabricLoader/GameProvider) Loading Minecraft 26.1.2 with Fabric Loader 0.19.3
+[23:15:49] [main/INFO] (FabricLoader/Mappings) Mappings not present!
+[23:15:49] [main/INFO] (FabricLoader) Loading 45 mods:
+	- divine_staff 1.0.9-test1
+	- divine_staff_tests 1.0.9-test1
+	- fabric-api 0.155.2+26.1.2
+	   |-- fabric-key-mapping-api-v1 2.0.4+e2bdee784c
+	   |-- fabric-model-loading-api-v1 8.0.11+c80601bb4c
+	   |-- fabric-renderer-api-v1 13.0.8+c80601bb4c
+	   |-- fabric-renderer-indigo 8.1.5+1403e82c4c
+	   |-- fabric-rendering-v1 23.3.1+e9207d814c
+	   |-- fabric-screen-api-v1 5.1.0+981dd9b24c
+	   \-- fabric-sound-api-v1 2.0.4+11a26f314c
+	- fabric-api-base 2.0.3+ece063234c
+	- fabric-api-lookup-api-v1 2.0.12+d5a053b64c
+	- fabric-biome-api-v1 18.0.5+2fa62b4e4c
+	- fabric-block-api-v1 3.0.2+ec56b6014c
+	- fabric-block-getter-api-v2 2.0.6+ec56b6014c
+	- fabric-command-api-v2 3.0.5+e2bdee784c
+	- fabric-content-registries-v0 11.3.0+0082c9664c
+	- fabric-convention-tags-v2 4.6.2+4f11f7994c
+	- fabric-crash-report-info-v1 1.0.3+9f78a5a84c
+	- fabric-creative-tab-api-v1 5.0.11+d871b99e4c
+	- fabric-data-attachment-api-v1 2.2.9+44a0bd1d4c
+	- fabric-data-generation-api-v1 24.3.3+cda368334c
+	- fabric-debug-api-v1 1.0.1+c792624d4c
+	- fabric-dimensions-v1 5.1.7+ad343a8d4c
+	- fabric-entity-events-v1 5.0.2+e2bdee784c
+	- fabric-events-interaction-v0 5.2.2+07b380be4c
+	- fabric-game-rule-api-v1 4.0.5+d871b99e4c
+	- fabric-gametest-api-v1 4.0.17+867b87624c
+	- fabric-item-api-v1 14.3.0+6d1aaa724c
+	- fabric-lifecycle-events-v1 4.1.1+df84eb3d4c
+	- fabric-loot-api-v3 3.0.12+00a1fba64c
+	- fabric-menu-api-v1 2.0.14+d871b99e4c
+	- fabric-message-api-v1 7.0.5+dae8ce3e4c
+	- fabric-networking-api-v1 6.3.1+554860db4c
+	- fabric-object-builder-api-v1 23.1.0+abb459f14c
+	- fabric-particles-v1 5.0.15+b61fef434c
+	- fabric-permission-api-v1 1.0.2+7437387b4c
+	- fabric-recipe-api-v1 9.0.16+be4b75ae4c
+	- fabric-registry-sync-v0 7.1.0+2fa62b4e4c
+	- fabric-rendering-fluids-v1 6.0.1+d871b99e4c
+	- fabric-resource-conditions-api-v1 6.1.0+83dd0ba34c
+	- fabric-resource-loader-v0 3.3.17+4fc5413f4c
+	- fabric-resource-loader-v1 2.0.10+7c44c7324c
+	- fabric-serialization-api-v1 2.0.3+11a26f314c
+	- fabric-tag-api-v1 2.1.1+371cf5db4c
+	- fabric-transfer-api-v1 8.0.6+357ea7334c
+	- fabric-transitive-access-wideners-v1 8.1.3+3ff549fb4c
+	- fabricloader 0.19.3
+	- java 25
+	- minecraft 26.1.2
+	- mixinextras 0.5.4
+	- quick_build 1.1.9-test18
+[23:15:49] [main/INFO] (FabricLoader/Mixin) SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/C:/Users/quit5700/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.17.3+mixin.0.8.7/41c4a3984a80f4679e759fb9f495587acc5cdac7/sponge-mixin-0.17.3+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[23:15:49] [main/INFO] (FabricLoader/Mixin) Compatibility level set to JAVA_25
+[23:15:50] [main/INFO] (FabricLoader/MixinExtras|Service) Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.4).
+[23:16:00] [main/INFO] (Minecraft) Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[23:16:00] [main/INFO] (FabricGameTestRunner) Starting test server
+[23:16:02] [main/INFO] (Minecraft) Loaded 1578 recipes
+[23:16:02] [main/INFO] (Minecraft) Loaded 1619 advancements
+[23:16:02] [main/INFO] (BiomeModificationImpl) Applied 0 biome modifications to 0 of 65 new biomes in 1.324 ms
+[23:16:02] [Server thread/INFO] (Minecraft) Selecting global world spawn...
+[23:16:02] [Server thread/INFO] (Minecraft) Loading 0 persistent chunks...
+[23:16:02] [Server thread/INFO] (Minecraft) Preparing spawn area: 100%
+[23:16:02] [Server thread/INFO] (Minecraft) Time elapsed: 201 ms
+[23:16:02] [Server thread/INFO] (Minecraft) Started game test server
+[23:16:02] [Server thread/INFO] (Minecraft) 14 tests are now running at position 7219595, -59, -6926237!
+[23:16:04] [Server thread/INFO] (Minecraft) Running test environment 'minecraft:default' batch 0 (14 tests)...
+[23:16:04] [Server thread/INFO] (Minecraft) test-mock-player[embedded] logged in with entity id 1 at (0.0, 0.0, 0.0)
+[23:16:04] [Server thread/INFO] (Minecraft) test-mock-player joined the game
+[23:16:04] [Server thread/INFO] (Minecraft) test-mock-player[embedded] logged in with entity id 12 at (0.0, 0.0, 0.0)
+[23:16:04] [Server thread/INFO] (Minecraft) test-mock-player joined the game
+[23:16:04] [Server thread/ERROR] (TestAnnotationLocator) Failed to invoke test method
+
+java.lang.reflect.InvocationTargetException
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:119)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at knot//net.fabricmc.fabric.impl.gametest.TestAnnotationLocator$TestMethod.lambda$testFunction$0(TestAnnotationLocator.java:144)
+	at knot//net.minecraft.gametest.framework.FunctionGameTestInstance.run(FunctionGameTestInstance.java:32)
+	at knot//net.minecraft.gametest.framework.GameTestInfo.startTest(GameTestInfo.java:177)
+	at knot//net.minecraft.gametest.framework.GameTestInfo.tickInternal(GameTestInfo.java:137)
+	at knot//net.minecraft.gametest.framework.GameTestInfo.tick(GameTestInfo.java:120)
+	at knot//net.minecraft.gametest.framework.GameTestTicker.lambda$tick$0(GameTestTicker.java:56)
+	at java.base/java.util.concurrent.CopyOnWriteArrayList.forEach(CopyOnWriteArrayList.java:905)
+	at knot//net.minecraft.gametest.framework.GameTestTicker.tick(GameTestTicker.java:56)
+	at knot//net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:1157)
+	at knot//net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1002)
+	at knot//net.minecraft.gametest.framework.GameTestServer.tickServer(GameTestServer.java:227)
+	at knot//net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1035)
+	at knot//net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:774)
+	at knot//net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:321)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: java.lang.AssertionError: both items have help
+	at knot//cn.quit5700.divinestaff.BatchGameTests.check(BatchGameTests.java:13)
+	at knot//cn.quit5700.divinestaff.BatchGameTests.optionalPages(BatchGameTests.java:64)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	... 16 more
+[23:16:04] [Server thread/INFO] (Minecraft) test-mock-player[embedded] logged in with entity id 23 at (0.0, 0.0, 0.0)
+[23:16:04] [Server thread/INFO] (Minecraft) test-mock-player joined the game
+[23:16:05] [Server thread/INFO] (Minecraft) test-mock-player[embedded] logged in with entity id 28 at (0.0, 0.0, 0.0)
+[23:16:05] [Server thread/INFO] (Minecraft) test-mock-player joined the game
+[23:16:05] [Server thread/INFO] (Minecraft) test-mock-player[embedded] logged in with entity id 30 at (0.0, 0.0, 0.0)
+[23:16:05] [Server thread/INFO] (Minecraft) test-mock-player joined the game
+[23:16:05] [Server thread/INFO] (Minecraft) [+++++X++++++++]
+[23:16:05] [Server thread/INFO] (Minecraft) ========= 14 GAME TESTS COMPLETE IN 2.342 s ======================
+[23:16:05] [Server thread/INFO] (Minecraft) 1 required tests failed :(
+[23:16:05] [Server thread/INFO] (Minecraft)    - divine_staff_tests:batch_game_tests_optional_pages: Unknown internal error: Failed to invoke test method: null
+[23:16:05] [Server thread/INFO] (Minecraft) ====================================================
+[23:16:05] [Server thread/INFO] (Minecraft) Stopping server
+[23:16:05] [Server thread/INFO] (Minecraft) Saving players
+[23:16:05] [Server thread/INFO] (Minecraft) test-mock-player lost connection: Server closed
+[23:16:05] [Server thread/INFO] (Minecraft) test-mock-player left the game
+[23:16:05] [Server thread/INFO] (Minecraft) test-mock-player lost connection: Server closed
+[23:16:05] [Server thread/INFO] (Minecraft) test-mock-player left the game
+[23:16:05] [Server thread/INFO] (Minecraft) test-mock-player lost connection: Server closed
+[23:16:05] [Server thread/INFO] (Minecraft) test-mock-player left the game
+[23:16:05] [Server thread/INFO] (Minecraft) Saving worlds
+[23:16:05] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[Test Level]'/minecraft:overworld
+[23:16:06] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[Test Level]'/minecraft:the_end
+[23:16:06] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[Test Level]'/minecraft:the_nether
+[23:16:06] [Server thread/INFO] (Minecraft) ThreadedAnvilChunkStorage (world): All chunks are saved
+[23:16:06] [Server thread/INFO] (Minecraft) ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[23:16:06] [Server thread/INFO] (Minecraft) ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[23:16:06] [Server thread/INFO] (Minecraft) ThreadedAnvilChunkStorage: All dimensions are saved
+[23:16:06] [Server thread/INFO] (Minecraft) Game test server shutting down
+
+> Task :runGameTest FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':runGameTest'.
+> Process 'command 'C:\Program Files\Zulu\zulu-25\bin\java.exe'' finished with non-zero exit value 1
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to generate a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 22s
+7 actionable tasks: 1 executed, 6 up-to-date

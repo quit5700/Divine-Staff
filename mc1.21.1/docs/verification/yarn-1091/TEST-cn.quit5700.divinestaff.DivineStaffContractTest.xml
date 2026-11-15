@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cn.quit5700.divinestaff.DivineStaffContractTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-11-07T15:20:53" hostname="QUIT5700" time="0.132">
+  <properties/>
+  <testcase name="modesAreLimitedLockedAndPersistedOnStaff()" classname="cn.quit5700.divinestaff.DivineStaffContractTest" time="0.013"/>
+  <testcase name="modeNamesIncludeTheirConfiguredItemAndFitTheButton()" classname="cn.quit5700.divinestaff.DivineStaffContractTest" time="0.001"/>
+  <testcase name="emptyModeCannotAddAndSuccessfulAddSelectsTheNewMode()" classname="cn.quit5700.divinestaff.DivineStaffContractTest" time="0.008"/>
+  <testcase name="firingConsumesInventoryButNeverTemplate()" classname="cn.quit5700.divinestaff.DivineStaffContractTest" time="0.003"/>
+  <testcase name="tntUsesItsYawOffsetForEveryShot()" classname="cn.quit5700.divinestaff.DivineStaffContractTest" time="0.005"/>
+  <testcase name="arrowsUseTheVanillaArrowItemFactoryWithTheStaffAsWeapon()" classname="cn.quit5700.divinestaff.DivineStaffContractTest" time="0.017"/>
+  <testcase name="modeSwitchCooldownIsIndependentFromFiringCooldown()" classname="cn.quit5700.divinestaff.DivineStaffContractTest" time="0.004"/>
+  <testcase name="allLanguagesHaveSameKeys()" classname="cn.quit5700.divinestaff.DivineStaffContractTest" time="0.058"/>
+  <testcase name="attackIsReservedForChargingAndCannotBreakBlocks()" classname="cn.quit5700.divinestaff.DivineStaffContractTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

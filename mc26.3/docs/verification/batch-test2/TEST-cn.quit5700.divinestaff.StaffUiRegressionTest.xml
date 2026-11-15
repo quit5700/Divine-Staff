@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cn.quit5700.divinestaff.StaffUiRegressionTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-10-28T11:47:47.788Z" hostname="QUIT5700" time="0.013">
+  <properties/>
+  <testcase name="confirmationFitsItsContentAndRemainsSmallerThanMainPanel()" classname="cn.quit5700.divinestaff.StaffUiRegressionTest" time="0.001"/>
+  <testcase name="inventoryAndCloseButtonStayInsideSupportedGuiSizes()" classname="cn.quit5700.divinestaff.StaffUiRegressionTest" time="0.001"/>
+  <testcase name="allInventoryCellsKeepTheirOriginalJavaSlotsWithoutDuplicates()" classname="cn.quit5700.divinestaff.StaffUiRegressionTest" time="0.001"/>
+  <testcase name="everyModeIsReachableExactlyOnceIncludingTheLastPartialPage()" classname="cn.quit5700.divinestaff.StaffUiRegressionTest" time="0.0"/>
+  <testcase name="allEightTranslationsHaveRealTextAndMatchingPlaceholders()" classname="cn.quit5700.divinestaff.StaffUiRegressionTest" time="0.009"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

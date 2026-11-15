@@ -1,0 +1,29 @@
+Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8
+
+> Configure project :
+Fabric Loom: 1.7.4
+
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :jar
+> Task :processIncludeJars
+> Task :sourcesJar
+> Task :remapSourcesJar
+> Task :compileTestJava
+> Task :processTestResources NO-SOURCE
+> Task :testClasses
+> Task :remapJar
+> Task :syncAsciiTestOutputs
+> Task :assemble
+
+> Task :test
+Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8
+
+> Task :validateAccessWidener NO-SOURCE
+> Task :check
+> Task :build
+> Task :copyDistribution
+
+BUILD SUCCESSFUL in 38s
+11 actionable tasks: 9 executed, 2 up-to-date

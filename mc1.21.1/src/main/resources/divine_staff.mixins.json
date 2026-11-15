@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "cn.quit5700.divinestaff.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "VeilPlayerMixin",
+    "VeilMobMixin",
+    "VeilTargetingMixin",
+    "VeilWardenMixin",
+    "VeilWitherMixin",
+    "VeilDragonMixin",
+    "VeilLivingMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "refmap": "divine_staff.refmap.json"
+}

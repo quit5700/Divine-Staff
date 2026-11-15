@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cn.quit5700.divinestaff.ModeGapRegressionTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-10-25T02:04:24.271Z" hostname="QUIT5700" time="5.39">
+  <properties/>
+  <testcase name="thirtyTwoFilledModesRemainTheLimit()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.04"/>
+  <testcase name="fillingPendingModeAllowsExactlyOneNewModeAndPreservesSavedData()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.001"/>
+  <testcase name="repeatedAddRequestsNeverCreateAdditionalEmptyModes()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.001"/>
+  <testcase name="switchingBackToFilledModeCannotBypassAnEmptyMode()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.001"/>
+  <testcase name="initialEmptyModeCannotBeSkipped()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.0"/>
+  <testcase name="quickCycleSkipsEmptyModesAndWrapsWithoutChangingTheirIndices()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.0"/>
+  <testcase name="legacyGapsAreNotDeletedOrRenumbered()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.0"/>
+  <testcase name="allEmptyQuickCycleKeepsSelectionAndSettingsCanStillSelectEmpty()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

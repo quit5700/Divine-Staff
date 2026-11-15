@@ -53,7 +53,7 @@ tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
 }
 
-def asciiTestRoot = file("${System.getProperty('java.io.tmpdir')}/divine-staff-test/${project.minecraft_version}")
+def asciiTestRoot = file("H:/CodexWork/staff-test-staging/1.21.11-1.0.9")
 tasks.register('syncAsciiTestOutputs', Sync) {
     dependsOn tasks.named('testClasses')
     into asciiTestRoot
@@ -93,3 +93,49 @@ tasks.register('copyDistribution', Copy) {
 }
 
 tasks.named('build') { finalizedBy tasks.named('copyDistribution') }
+
+loom { mixin { useLegacyMixinAp = true; defaultRefmapName = "divine_staff.refmap.json" } }
+
+tasks.named('sourcesJar', Jar) {
+ filesMatching('fabric.mod.json') { expand([version:project.version,loader_version:project.loader_version,minecraft_version:project.minecraft_version,java_version:project.java_version,fabric_version:project.fabric_version]) }
+ from('gradle.properties')
+ from('VERSION_INFO.md')
+}
+
+sourceSets {
+ testmod {
+  compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+  runtimeClasspath += sourceSets.main.output + sourceSets.main.runtimeClasspath
+ }
+}
+dependencies { modImplementation files('verification-libs/fabric-gametest-api-v1-3.1.27+4fc5413f3e.jar') }
+loom {
+ mods {
+  divine_staff { sourceSet sourceSets.main }
+  divine_staff_tests { sourceSet sourceSets.testmod }
+ }
+ runs {
+  gameTest {
+   server()
+   name 'Staff behavior verification'
+   source sourceSets.testmod
+   runDir 'build/gametest'
+   vmArg '-Dfabric-api.gametest=true'
+   vmArg '-Dfabric-api.gametest.report-file=../gametest-results.xml'
+  }
+ }
+}
+
+// Runtime behavior tests need the named Minecraft classes as well as mod dependencies.
+tasks.withType(Test).configureEach { classpath += sourceSets.main.compileClasspath }
+
+// Stage runtime jars as well as test classes: named Minecraft jars may live under Chinese project paths.
+tasks.named('syncAsciiTestOutputs', Sync) {
+ from((sourceSets.main.compileClasspath + configurations.testRuntimeClasspath).filter { it.isFile() && it.name.endsWith('.jar') }) { into 'runtime-libs' }
+}
+tasks.withType(Test).configureEach {
+ doFirst {
+  classpath = files("$asciiTestRoot/test-classes", "$asciiTestRoot/test-resources", "$asciiTestRoot/main-classes", "$asciiTestRoot/main-resources") + fileTree("$asciiTestRoot/runtime-libs") { include '*.jar' }
+  file("$buildDir/test-runtime-classpath.txt").setText(classpath.asPath, 'UTF-8')
+ }
+}

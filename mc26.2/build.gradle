@@ -35,7 +35,7 @@ dependencies {
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }
 
-def asciiTestRoot = file("${System.getProperty('java.io.tmpdir')}/divine-staff-test/${project.minecraft_version}")
+def asciiTestRoot = file("H:/CodexWork/staff-test-staging/26.2-1.0.9")
 def mappedMinecraftJar = file("${gradle.gradleUserHomeDir}/caches/fabric-loom/minecraftMaven/net/minecraft/minecraft-merged-deobf/${project.minecraft_version}/minecraft-merged-deobf-${project.minecraft_version}.jar")
 tasks.register('syncAsciiTestOutputs', Sync) {
     dependsOn tasks.named('testClasses')
@@ -78,6 +78,8 @@ processResources {
 tasks.withType(JavaCompile).configureEach {
     options.release = 25
     options.encoding = 'UTF-8'
+    options.fork = true
+    options.forkOptions.jvmArgs += ['-Dfile.encoding=UTF-8', '-Dstdout.encoding=UTF-8', '-Dstderr.encoding=UTF-8']
 }
 
 java {
@@ -98,3 +100,45 @@ tasks.register('copyDistribution', Copy) {
 }
 
 tasks.named('build') { finalizedBy tasks.named('copyDistribution') }
+
+// Headless game tests apply the actual Fabric mixins; test mod is not shipped.
+sourceSets {
+    testmod {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.output + sourceSets.main.runtimeClasspath
+    }
+}
+dependencies {
+    testmodImplementation 'net.fabricmc.fabric-api:fabric-gametest-api-v1:4.0.21+4a7fa0819e'
+}
+loom {
+    mods {
+        divine_staff { sourceSet sourceSets.main }
+        divine_staff_tests { sourceSet sourceSets.testmod }
+    }
+    runs {
+        gameTest {
+            server()
+            name 'Armor game tests'
+            source sourceSets.testmod
+            runDir 'build/gametest'
+            vmArg '-Dfabric-api.gametest=true'
+            vmArg '-Dfabric-api.gametest.report-file=../gametest-results.xml'
+        }
+    }
+}
+
+// Keep the published sources archive versioned as explicitly as the runtime jar.
+tasks.named('sourcesJar', Jar) {
+    filesMatching('fabric.mod.json') {
+        expand([
+            version: project.version,
+            loader_version: project.loader_version,
+            minecraft_version: project.minecraft_version,
+            java_version: project.java_version,
+            fabric_version: project.fabric_version
+        ])
+    }
+    from('VERSION_INFO.md')
+    from('gradle.properties')
+}

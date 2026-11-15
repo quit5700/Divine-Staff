@@ -1,0 +1,142 @@
+[
+  {
+    "minecraft": "1.20.1",
+    "parent_render_calls_background": false,
+    "background_calls_blur": false,
+    "finding": "父类render不隐式执行背景，无此同因",
+    "original_screens": {
+      "YarnRecoverScreen": {
+        "panel_before_parent_render": true
+      },
+      "DivineStaffScreen": {
+        "panel_before_parent_render": true
+      }
+    }
+  },
+  {
+    "minecraft": "1.20.4",
+    "parent_render_calls_background": true,
+    "background_calls_blur": false,
+    "finding": "父类render叠盖背景暗层，未调用模糊",
+    "original_screens": {
+      "YarnRecoverScreen": {
+        "panel_before_parent_render": true
+      },
+      "DivineStaffScreen": {
+        "panel_before_parent_render": true
+      }
+    }
+  },
+  {
+    "minecraft": "1.21.1",
+    "parent_render_calls_background": true,
+    "background_calls_blur": true,
+    "finding": "模糊在父类render内部执行，原版接入顺序需修复",
+    "original_screens": {
+      "YarnRecoverScreen": {
+        "panel_before_parent_render": true
+      },
+      "DivineStaffScreen": {
+        "panel_before_parent_render": true
+      }
+    }
+  },
+  {
+    "minecraft": "1.21.4",
+    "parent_render_calls_background": true,
+    "background_calls_blur": true,
+    "finding": "模糊在父类render内部执行，原版接入顺序需修复",
+    "original_screens": {
+      "YarnRecoverScreen": {
+        "panel_before_parent_render": true
+      },
+      "DivineStaffScreen": {
+        "panel_before_parent_render": true
+      }
+    }
+  },
+  {
+    "minecraft": "1.21.8",
+    "parent_render_calls_background": false,
+    "background_calls_blur": true,
+    "finding": "背景与界面绘制分阶段，未发现此同因",
+    "original_screens": {
+      "YarnRecoverScreen": {
+        "panel_before_parent_render": true
+      },
+      "DivineStaffScreen": {
+        "panel_before_parent_render": true
+      }
+    }
+  },
+  {
+    "minecraft": "1.21.10",
+    "parent_render_calls_background": false,
+    "background_calls_blur": true,
+    "finding": "外层入口先执行背景再绘制界面，未发现此同因",
+    "original_screens": {
+      "YarnRecoverScreen": {
+        "panel_before_parent_render": true
+      },
+      "DivineStaffScreen": {
+        "panel_before_parent_render": true
+      }
+    }
+  },
+  {
+    "minecraft": "1.21.11",
+    "parent_render_calls_background": false,
+    "background_calls_blur": true,
+    "finding": "外层入口先执行背景再绘制界面，未发现此同因",
+    "original_screens": {
+      "YarnRecoverScreen": {
+        "panel_before_parent_render": true
+      },
+      "DivineStaffScreen": {
+        "panel_before_parent_render": true
+      }
+    }
+  },
+  {
+    "minecraft": "26.1.2",
+    "parent_render_calls_background": false,
+    "background_calls_blur": false,
+    "finding": "背景与界面绘制分阶段，未发现此同因",
+    "original_screens": {
+      "YarnRecoverScreen": {
+        "panel_before_parent_render": null
+      },
+      "DivineStaffScreen": {
+        "panel_before_parent_render": null
+      }
+    }
+  },
+  {
+    "minecraft": "26.2",
+    "parent_render_calls_background": false,
+    "background_calls_blur": false,
+    "finding": "背景与界面绘制分阶段，未发现此同因",
+    "original_screens": {
+      "YarnRecoverScreen": {
+        "panel_before_parent_render": null
+      },
+      "DivineStaffScreen": {
+        "panel_before_parent_render": null
+      }
+    }
+  },
+  {
+    "minecraft": "26.3",
+    "parent_render_calls_background": false,
+    "background_calls_blur": false,
+    "finding": "背景与界面绘制分阶段，未发现此同因",
+    "original_screens": {
+      "YarnRecoverScreen": {
+        "panel_before_parent_render": null
+      },
+      "DivineStaffScreen": {
+        "panel_before_parent_render": null
+      }
+    }
+  }
+]

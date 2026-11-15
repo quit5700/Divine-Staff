@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:leather_chestplate",
+    "minecraft:ender_pearl",
+    "minecraft:gold_ingot"
+  ],
+  "result": {
+    "id": "divine_staff:veil_chestplate",
+    "count": 1
+  }
+}

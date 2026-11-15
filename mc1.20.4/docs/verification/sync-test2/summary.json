@@ -1,0 +1,47 @@
+{
+  "minecraft": "1.20.4",
+  "unit_tests": 43,
+  "game_tests": {
+    "absent": 13,
+    "present": 13
+  },
+  "visual_acceptance": "本次界面绘制更新待用户复测",
+  "environment": [
+    {
+      "profile": "G:\\game\\mcfabric\\.minecraft\\versions\\1.20.4-Fabric-mtr\\1.20.4-Fabric-mtr.json",
+      "mods_directory": "G:\\game\\mcfabric\\.minecraft\\versions\\1.20.4-Fabric-mtr\\mods",
+      "loader": "net.fabricmc:fabric-loader:0.19.3",
+      "mods": {
+        "divine_staff": {
+          "version": "1.0.9-test1",
+          "path": "G:\\game\\mcfabric\\.minecraft\\versions\\1.20.4-Fabric-mtr\\mods\\divine-staff-1.0.9-test1-mc1.20.4-fabric.jar",
+          "depends": {
+            "fabricloader": ">=0.19.3",
+            "minecraft": "~1.20.4",
+            "java": ">=17",
+            "fabric-api": ">=0.97.3+1.20.4"
+          }
+        },
+        "fabric-api": {
+          "version": "0.97.3+1.20.4",
+          "path": "G:\\game\\mcfabric\\.minecraft\\versions\\1.20.4-Fabric-mtr\\mods\\fabric-api-0.97.3+1.20.4.jar",
+          "depends": {
+            "fabricloader": ">=0.15.1",
+            "java": ">=17",
+            "minecraft": ">=1.20.3- <1.20.5-"
+          }
+        },
+        "quick_build": {
+          "version": "1.1.9-test22",
+          "path": "G:\\game\\mcfabric\\.minecraft\\versions\\1.20.4-Fabric-mtr\\mods\\quick-build-1.1.9-test22-mc1.20.4-fabric.jar",
+          "depends": {
+            "fabricloader": ">=0.15.11",
+            "minecraft": "~1.20.4",
+            "java": ">=17",
+            "fabric-api": ">=0.97.3+1.20.4"
+          }
+        }
+      }
+    }
+  ]
+}

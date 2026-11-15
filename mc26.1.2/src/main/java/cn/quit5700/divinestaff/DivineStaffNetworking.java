@@ -62,6 +62,7 @@ public final class DivineStaffNetworking {
     }
 
     private static void charge(ServerPlayer player, ChargePayload payload) {
+        if (RedYarn.holds(player)) { CHARGE_START.remove(player.getUUID()); return; }
         if (payload.pressed) {
             if (holdsStaff(player)) CHARGE_START.putIfAbsent(player.getUUID(), player.level().getGameTime());
             return;

@@ -25,8 +25,13 @@ public final class DivineStaffMod implements ModInitializer {
 
     @Override
     public void onInitialize() {
+        VeilArmor.initialize();
+        RedYarn.initialize();
+        StaffRegistryContext.initialize();
+        DivineStaffHelp.register();
+        QuickBuildPageCompat.register(MOD_ID,100,"tools",java.util.List.of("divine_staff:divine_staff","divine_staff:veil_chestplate","divine_staff:red_yarn"));
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.COMBAT)
-                .register(entries -> entries.accept(DIVINE_STAFF));
+                .register(entries -> { entries.accept(DIVINE_STAFF); entries.accept(VeilArmor.CHESTPLATE); entries.accept(RedYarn.ITEM); });
         DivineStaffEntities.initialize();
         DivineStaffNetworking.registerServer();
         AttackBlockCallback.EVENT.register((player, level, hand, pos, direction) ->

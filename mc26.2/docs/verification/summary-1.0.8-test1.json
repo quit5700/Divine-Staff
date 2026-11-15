@@ -1,0 +1,13 @@
+{
+  "minecraft": "26.2",
+  "version": "1.0.8-test1",
+  "unit_regression": 39,
+  "game_tests_absent": 11,
+  "game_tests_present": 11,
+  "builtin_baseline_per_environment": 1,
+  "languages": 8,
+  "translation_keys": 36,
+  "new_help_keys": 16,
+  "quick_build_tested": "1.1.9-test2",
+  "visual_acceptance": "待用户实测"
+}

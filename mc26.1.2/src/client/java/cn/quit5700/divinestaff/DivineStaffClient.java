@@ -12,6 +12,7 @@ public final class DivineStaffClient implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
+        RedYarnClient.initialize();
         EntityRendererRegistry.register(DivineStaffEntities.STAFF_PROJECTILE, ThrownItemRenderer::new);
         ClientPlayNetworking.registerGlobalReceiver(DivineStaffNetworking.OpenPayload.ID, (payload, context) ->
                 Minecraft.getInstance().execute(() -> Minecraft.getInstance().setScreenAndShow(new DivineStaffScreen(payload))));
@@ -19,7 +20,7 @@ public final class DivineStaffClient implements ClientModInitializer {
             if (client.player == null) { releaseIfNeeded(); return; }
             boolean holds = client.player.getMainHandItem().is(DivineStaffMod.DIVINE_STAFF)
                     || client.player.getOffhandItem().is(DivineStaffMod.DIVINE_STAFF);
-            boolean down = holds && client.options.keyAttack.isDown();
+            boolean down = holds && !RedYarn.holds(client.player) && client.options.keyAttack.isDown();
             if (down != attacking) {
                 attacking = down;
                 ClientPlayNetworking.send(new DivineStaffNetworking.ChargePayload(down));

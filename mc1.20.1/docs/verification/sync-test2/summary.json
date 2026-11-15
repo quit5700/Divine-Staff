@@ -1,0 +1,74 @@
+{
+  "minecraft": "1.20.1",
+  "unit_tests": 41,
+  "game_tests": {
+    "absent-low": 13,
+    "absent-high": 13,
+    "present": 13
+  },
+  "visual_acceptance": "本次界面绘制更新待用户复测",
+  "environment": [
+    {
+      "profile": "G:\\game\\mcfabric\\.minecraft\\versions\\1.20.1-Fabric-mtr\\1.20.1-Fabric-mtr.json",
+      "mods_directory": "G:\\game\\mcfabric\\.minecraft\\versions\\1.20.1-Fabric-mtr\\mods",
+      "loader": "net.fabricmc:fabric-loader:0.19.3",
+      "mods": {
+        "divine_staff": {
+          "version": "1.0.9-test1",
+          "path": "G:\\game\\mcfabric\\.minecraft\\versions\\1.20.1-Fabric-mtr\\mods\\divine-staff-1.0.9-test1-mc1.20.1-fabric.jar",
+          "depends": {
+            "fabricloader": ">=0.19.3",
+            "minecraft": "~1.20.1",
+            "java": ">=17",
+            "fabric-api": ">=0.92.11+1.20.1"
+          }
+        },
+        "fabric-api": {
+          "version": "0.92.11+1.20.1",
+          "path": "G:\\game\\mcfabric\\.minecraft\\versions\\1.20.1-Fabric-mtr\\mods\\fabric-api-0.92.11+1.20.1.jar",
+          "depends": {
+            "fabricloader": ">=0.16.10",
+            "java": ">=17",
+            "minecraft": ">=1.20 <1.20.2-"
+          }
+        },
+        "quick_build": {
+          "version": "1.1.9-test22",
+          "path": "G:\\game\\mcfabric\\.minecraft\\versions\\1.20.1-Fabric-mtr\\mods\\quick-build-1.1.9-test22-mc1.20.1-fabric.jar",
+          "depends": {
+            "fabricloader": ">=0.16.14",
+            "minecraft": "~1.20.1",
+            "java": ">=17",
+            "fabric-api": ">=0.92.9+1.20.1"
+          }
+        }
+      }
+    },
+    {
+      "profile": "G:\\game\\mcfabric\\.minecraft\\versions\\1.20.1-Fabric\\1.20.1-Fabric.json",
+      "mods_directory": "G:\\game\\mcfabric\\.minecraft\\versions\\1.20.1-Fabric\\mods",
+      "loader": "net.fabricmc:fabric-loader:0.18.4",
+      "mods": {
+        "fabric-api": {
+          "version": "0.92.11+1.20.1",
+          "path": "G:\\game\\mcfabric\\.minecraft\\versions\\1.20.1-Fabric\\mods\\fabric-api-0.92.11+1.20.1.jar",
+          "depends": {
+            "fabricloader": ">=0.16.10",
+            "java": ">=17",
+            "minecraft": ">=1.20 <1.20.2-"
+          }
+        },
+        "quick_build": {
+          "version": "1.1.9-test22",
+          "path": "G:\\game\\mcfabric\\.minecraft\\versions\\1.20.1-Fabric\\mods\\quick-build-1.1.9-test22-mc1.20.1-fabric.jar",
+          "depends": {
+            "fabricloader": ">=0.16.14",
+            "minecraft": "~1.20.1",
+            "java": ">=17",
+            "fabric-api": ">=0.92.9+1.20.1"
+          }
+        }
+      }
+    }
+  ]
+}

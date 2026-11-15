@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cn.quit5700.divinestaff.ModeGapRegressionTest" tests="8" skipped="0" failures="2" errors="0" timestamp="2026-09-12T09:38:31.568Z" hostname="QUIT5700" time="0.068">
+  <properties/>
+  <testcase name="thirtyTwoFilledModesRemainTheLimit()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.053"/>
+  <testcase name="fillingPendingModeAllowsExactlyOneNewModeAndPreservesSavedData()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.002"/>
+  <testcase name="repeatedAddRequestsNeverCreateAdditionalEmptyModes()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.001"/>
+  <testcase name="switchingBackToFilledModeCannotBypassAnEmptyMode()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.0"/>
+  <testcase name="initialEmptyModeCannotBeSkipped()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.0"/>
+  <testcase name="quickCycleSkipsEmptyModesAndWrapsWithoutChangingTheirIndices()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.007">
+    <failure message="org.opentest4j.AssertionFailedError: expected: &lt;0&gt; but was: &lt;1&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: expected: &lt;0&gt; but was: &lt;1&gt;
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at app//org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at app//org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at app//org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
+	at app//org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
+	at app//cn.quit5700.divinestaff.ModeGapRegressionTest.quickCycleSkipsEmptyModesAndWrapsWithoutChangingTheirIndices(ModeGapRegressionTest.java:24)
+	at java.base@25.0.3/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base@25.0.3/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base@25.0.3/java.util.ArrayList.forEach(ArrayList.java:1604)
+</failure>
+  </testcase>
+  <testcase name="legacyGapsAreNotDeletedOrRenumbered()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.0"/>
+  <testcase name="allEmptyQuickCycleKeepsSelectionAndSettingsCanStillSelectEmpty()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.001">
+    <failure message="org.opentest4j.AssertionFailedError: expected: &lt;1&gt; but was: &lt;0&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: expected: &lt;1&gt; but was: &lt;0&gt;
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at app//org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at app//org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at app//org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
+	at app//org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
+	at app//cn.quit5700.divinestaff.ModeGapRegressionTest.allEmptyQuickCycleKeepsSelectionAndSettingsCanStillSelectEmpty(ModeGapRegressionTest.java:46)
+	at java.base@25.0.3/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base@25.0.3/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base@25.0.3/java.util.ArrayList.forEach(ArrayList.java:1604)
+</failure>
+  </testcase>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

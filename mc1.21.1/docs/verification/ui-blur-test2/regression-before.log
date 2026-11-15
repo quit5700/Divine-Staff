@@ -1,0 +1,59 @@
+Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8
+Starting a Gradle Daemon (subsequent builds will be faster)
+
+> Configure project :
+Fabric Loom: 1.7.4
+:remapping 52 mods from modImplementation (java-api)
+
+duplicate input class net/fabricmc/fabric/mixin/tag/package-info, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-convention-tags-v2\2.12.0+c3656daa19\c0102562eec192f4cfd2287e878cd57e66139a87\fabric-convention-tags-v2-2.12.0+c3656daa19.jar and C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-tag-api-v1\1.3.0+1eb36c0719\ba08d91572b12cd23a2d7a193ed45c26f8da62b0\fabric-tag-api-v1-1.3.0+1eb36c0719.jar
+duplicate input class net/fabricmc/fabric/mixin/gametest/server/package-info, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\2.0.5+6fc22b9919\cb16248ce87f18af0c4104dcfd7d4f4e365e43f8\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar and H:\CodexWork\神箭法杖\mc1.21.1-1.0.9-test2\verification-libs\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar
+duplicate input class net/fabricmc/fabric/mixin/gametest/server/MainMixin, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\2.0.5+6fc22b9919\cb16248ce87f18af0c4104dcfd7d4f4e365e43f8\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar and H:\CodexWork\神箭法杖\mc1.21.1-1.0.9-test2\verification-libs\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar
+duplicate input class net/fabricmc/fabric/mixin/gametest/package-info, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\2.0.5+6fc22b9919\cb16248ce87f18af0c4104dcfd7d4f4e365e43f8\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar and H:\CodexWork\神箭法杖\mc1.21.1-1.0.9-test2\verification-libs\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar
+duplicate input class net/fabricmc/fabric/mixin/gametest/TestServerMixin, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\2.0.5+6fc22b9919\cb16248ce87f18af0c4104dcfd7d4f4e365e43f8\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar and H:\CodexWork\神箭法杖\mc1.21.1-1.0.9-test2\verification-libs\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar
+duplicate input class net/fabricmc/fabric/mixin/gametest/TestFunctionsMixin, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\2.0.5+6fc22b9919\cb16248ce87f18af0c4104dcfd7d4f4e365e43f8\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar and H:\CodexWork\神箭法杖\mc1.21.1-1.0.9-test2\verification-libs\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar
+duplicate input class net/fabricmc/fabric/mixin/gametest/TestCommandMixin, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\2.0.5+6fc22b9919\cb16248ce87f18af0c4104dcfd7d4f4e365e43f8\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar and H:\CodexWork\神箭法杖\mc1.21.1-1.0.9-test2\verification-libs\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar
+duplicate input class net/fabricmc/fabric/mixin/gametest/StructureTemplateManagerMixin, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\2.0.5+6fc22b9919\cb16248ce87f18af0c4104dcfd7d4f4e365e43f8\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar and H:\CodexWork\神箭法杖\mc1.21.1-1.0.9-test2\verification-libs\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar
+duplicate input class net/fabricmc/fabric/mixin/gametest/MinecraftServerMixin, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\2.0.5+6fc22b9919\cb16248ce87f18af0c4104dcfd7d4f4e365e43f8\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar and H:\CodexWork\神箭法杖\mc1.21.1-1.0.9-test2\verification-libs\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar
+duplicate input class net/fabricmc/fabric/mixin/gametest/CommandManagerMixin, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\2.0.5+6fc22b9919\cb16248ce87f18af0c4104dcfd7d4f4e365e43f8\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar and H:\CodexWork\神箭法杖\mc1.21.1-1.0.9-test2\verification-libs\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar
+duplicate input class net/fabricmc/fabric/mixin/gametest/ArgumentTypesMixin, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\2.0.5+6fc22b9919\cb16248ce87f18af0c4104dcfd7d4f4e365e43f8\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar and H:\CodexWork\神箭法杖\mc1.21.1-1.0.9-test2\verification-libs\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar
+duplicate input class net/fabricmc/fabric/impl/gametest/package-info, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\2.0.5+6fc22b9919\cb16248ce87f18af0c4104dcfd7d4f4e365e43f8\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar and H:\CodexWork\神箭法杖\mc1.21.1-1.0.9-test2\verification-libs\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar
+duplicate input class net/fabricmc/fabric/impl/gametest/SavingXmlReportingTestCompletionListener, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\2.0.5+6fc22b9919\cb16248ce87f18af0c4104dcfd7d4f4e365e43f8\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar and H:\CodexWork\神箭法杖\mc1.21.1-1.0.9-test2\verification-libs\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar
+duplicate input class net/fabricmc/fabric/impl/gametest/FabricGameTestModInitializer, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\2.0.5+6fc22b9919\cb16248ce87f18af0c4104dcfd7d4f4e365e43f8\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar and H:\CodexWork\神箭法杖\mc1.21.1-1.0.9-test2\verification-libs\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar
+duplicate input class net/fabricmc/fabric/impl/gametest/FabricGameTestHelper, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\2.0.5+6fc22b9919\cb16248ce87f18af0c4104dcfd7d4f4e365e43f8\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar and H:\CodexWork\神箭法杖\mc1.21.1-1.0.9-test2\verification-libs\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar
+duplicate input class net/fabricmc/fabric/api/gametest/v1/FabricGameTest, from C:\Users\quit5700\.gradle\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\2.0.5+6fc22b9919\cb16248ce87f18af0c4104dcfd7d4f4e365e43f8\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar and H:\CodexWork\神箭法杖\mc1.21.1-1.0.9-test2\verification-libs\fabric-gametest-api-v1-2.0.5+6fc22b9919.jar
+
+> Configure project :
+:remapping sources
+
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :compileTestJava
+> Task :processTestResources NO-SOURCE
+> Task :testClasses
+> Task :syncAsciiTestOutputs
+
+> Task :test
+Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8
+
+ScreenBlurRegressionTest > recoveryTextAfterBlur() FAILED
+    org.opentest4j.AssertionFailedError at ScreenBlurRegressionTest.java:10
+
+ScreenBlurRegressionTest > settingsTitleAfterBlur() FAILED
+
+    org.opentest4j.AssertionFailedError at ScreenBlurRegressionTest.java:10
+2 tests completed, 2 failed
+
+
+> Task :test FAILED
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':test'.
+> There were failing tests. See the report at: file:///H:/CodexWork/%E7%A5%9E%E7%AE%AD%E6%B3%95%E6%9D%96/mc1.21.1-1.0.9-test2/build/reports/tests/test/index.html
+
+* Try:
+> Run with --scan to get full insights.
+
+BUILD FAILED in 3m 16s
+5 actionable tasks: 5 executed

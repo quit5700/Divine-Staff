@@ -1,0 +1,8 @@
+{
+  "unit_tests": 33,
+  "game_tests": {
+    "absent": 11,
+    "present": 11
+  },
+  "status": "自动验证通过，客户端实机待验收"
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [" O ", " N ", " N "],
+  "key": {
+    "O": "minecraft:obsidian",
+    "N": "minecraft:netherite_ingot"
+  },
+  "result": {
+    "id": "divine_staff:divine_staff",
+    "count": 1
+  }
+}

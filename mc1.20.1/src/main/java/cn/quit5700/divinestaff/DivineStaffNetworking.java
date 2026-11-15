@@ -53,6 +53,7 @@ public final class DivineStaffNetworking {
     }
 
     private static void charge(ServerPlayer player, boolean pressed) {
+        if (RedYarn.holds(player)) { CHARGE_START.remove(player.getUUID()); return; }
         if (pressed) { if (holdsStaff(player)) CHARGE_START.putIfAbsent(player.getUUID(), player.level().getGameTime()); return; }
         Long start = CHARGE_START.remove(player.getUUID()); if (start == null || !holdsStaff(player)) return;
         DivineStaffFiring.fire(player, ChargeRules.requestedShots(Math.max(0L, player.level().getGameTime() - start)));

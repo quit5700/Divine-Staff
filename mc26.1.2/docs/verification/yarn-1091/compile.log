@@ -1,0 +1,77 @@
+Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8
+Starting a Gradle Daemon, 6 busy and 6 incompatible Daemons could not be reused, use --status for details
+
+> Configure project :
+Fabric Loom: 1.15.5
+
+> Task :compileJava
+注: C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc26.1.2-1.0.9-test1\src\client\java\cn\quit5700\divinestaff\DivineStaffClient.java使用或覆盖了已过时的 API。
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+
+> Task :processResources
+> Task :classes
+
+> Task :compileTestmodJava FAILED
+C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc26.1.2-1.0.9-test1\src\testmod\java\cn\quit5700\divinestaff\BatchGameTests.java:17: 警告: [removal] GameTestHelper 中的 makeMockServerPlayerInLevel() 已过时, 且标记为待删除
+  var connected=h.makeMockServerPlayerInLevel();
+                 ^
+C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc26.1.2-1.0.9-test1\src\testmod\java\cn\quit5700\divinestaff\BatchGameTests.java:52: 警告: [removal] GameTestHelper 中的 makeMockServerPlayerInLevel() 已过时, 且标记为待删除
+  var p=h.makeMockServerPlayerInLevel();var w=h.spawn(EntityType.WITHER,0,2,0);w.setNoAi(true);w.setAlternativeTarget(1,p.getId());
+         ^
+C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc26.1.2-1.0.9-test1\src\testmod\java\cn\quit5700\divinestaff\YarnGameTests.java:17: 警告: [removal] GameTestHelper 中的 makeMockServerPlayerInLevel() 已过时, 且标记为待删除
+  var connected=h.makeMockServerPlayerInLevel();
+                 ^
+C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc26.1.2-1.0.9-test1\src\testmod\java\cn\quit5700\divinestaff\YarnGameTests.java:18: 错误: 找不到符号
+  var p=new net.minecraft.server.level.ServerPlayer(h.getLevel().getServer(),h.getLevel(),new com.mojang.authlib.GameProfile(java.util.UUID.randomUUID(),"staff_verify"),net.minecraft.server.level.ClientInformation.createDefault());p.connection=connected.connection;p.setGameMode(GameType.SURVIVAL);
+                                                                                                                                                                                                                                                                                       ^
+  符号:   变量 GameType
+  位置: 类 YarnGameTests
+C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc26.1.2-1.0.9-test1\src\testmod\java\cn\quit5700\divinestaff\YarnGameTests.java:61: 错误: 找不到符号
+        var zombie=h.spawn(net.minecraft.world.entity.EntityTypes.ZOMBIE,1,2,1);zombie.setNoAi(true);
+                                                     ^
+  符号:   类 EntityTypes
+  位置: 程序包 net.minecraft.world.entity
+2 个错误
+3 个警告
+
+[Incubating] Problems report is available at: file:///C:/Users/quit5700/Documents/mc%E6%A8%A1%E7%BB%84/%E7%A5%9E%E6%98%8E%E6%B3%95%E6%9D%96%E7%8B%AC%E7%AB%8B%E7%BB%B4%E6%8A%A4/%E7%A5%9E%E6%98%8E%E6%B3%95%E6%9D%96%E6%A8%A1%E7%BB%84/mc26.1.2-1.0.9-test1/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileTestmodJava'.
+> Compilation failed; see the compiler output below.
+  C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc26.1.2-1.0.9-test1\src\testmod\java\cn\quit5700\divinestaff\YarnGameTests.java:18: 错误: 找不到符号
+    var p=new net.minecraft.server.level.ServerPlayer(h.getLevel().getServer(),h.getLevel(),new com.mojang.authlib.GameProfile(java.util.UUID.randomUUID(),"staff_verify"),net.minecraft.server.level.ClientInformation.createDefault());p.connection=connected.connection;p.setGameMode(GameType.SURVIVAL);
+                                                                                                                                                                                                                                                                                         ^
+    符号:   变量 GameType
+    位置: 类 YarnGameTests
+  C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc26.1.2-1.0.9-test1\src\testmod\java\cn\quit5700\divinestaff\YarnGameTests.java:61: 错误: 找不到符号
+          var zombie=h.spawn(net.minecraft.world.entity.EntityTypes.ZOMBIE,1,2,1);zombie.setNoAi(true);
+                                                       ^
+    符号:   类 EntityTypes
+    位置: 程序包 net.minecraft.world.entity
+  C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc26.1.2-1.0.9-test1\src\testmod\java\cn\quit5700\divinestaff\BatchGameTests.java:17: 警告: [removal] GameTestHelper 中的 makeMockServerPlayerInLevel() 已过时, 且标记为待删除
+    var connected=h.makeMockServerPlayerInLevel();
+                   ^
+  C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc26.1.2-1.0.9-test1\src\testmod\java\cn\quit5700\divinestaff\BatchGameTests.java:52: 警告: [removal] GameTestHelper 中的 makeMockServerPlayerInLevel() 已过时, 且标记为待删除
+    var p=h.makeMockServerPlayerInLevel();var w=h.spawn(EntityType.WITHER,0,2,0);w.setNoAi(true);w.setAlternativeTarget(1,p.getId());
+           ^
+  C:\Users\quit5700\Documents\mc模组\神明法杖独立维护\神明法杖模组\mc26.1.2-1.0.9-test1\src\testmod\java\cn\quit5700\divinestaff\YarnGameTests.java:17: 警告: [removal] GameTestHelper 中的 makeMockServerPlayerInLevel() 已过时, 且标记为待删除
+    var connected=h.makeMockServerPlayerInLevel();
+                   ^
+  2 个错误
+  3 个警告
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to generate a Build Scan (powered by Develocity).
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 1m 22s
+3 actionable tasks: 3 executed

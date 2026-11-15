@@ -1,0 +1,489 @@
+{
+  "namespace": "divine_staff_hud",
+  "button_label": {
+    "type": "label", "text": "$button_text", "color": [0.08, 0.08, 0.08], "shadow": false,
+    "text_alignment": "center", "anchor_from": "center", "anchor_to": "center",
+    "size": ["100%", 8], "offset": [0, 0], "font_scale_factor": 0.78, "layer": 3
+  },
+  "arrow_label": {
+    "type": "label", "text": "$button_text", "color": [0.08, 0.08, 0.08], "shadow": false,
+    "text_alignment": "center", "anchor_from": "center", "anchor_to": "center",
+    "size": ["100%", 10], "offset": [0, 0], "font_scale_factor": 1.15, "layer": 3
+  },
+  "default": {
+    "type": "image", "texture": "textures/ui/divine_staff/button",
+    "size": ["100%", "100%"], "layer": 1
+  },
+  "pressed": {
+    "type": "image", "texture": "textures/ui/divine_staff/button_pressed",
+    "size": ["100%", "100%"], "layer": 1
+  },
+  "hover": {
+    "type": "image", "texture": "textures/ui/divine_staff/button_hover",
+    "size": ["100%", "100%"], "layer": 1
+  },
+  "settings_background": {
+    "type": "image", "texture": "textures/ui/divine_staff/settings_background",
+    "size": ["100%", "100%"], "layer": 0
+  },
+  "slot_default": {
+    "type": "image", "texture": "textures/ui/divine_staff/inventory_slot",
+    "size": ["100%", "100%"], "layer": 1
+  },
+  "slot_pressed": {
+    "type": "image", "texture": "textures/ui/divine_staff/inventory_slot",
+    "size": ["100%", "100%"], "layer": 1
+  },
+  "slot_hover": {
+    "type": "image", "texture": "textures/ui/divine_staff/inventory_slot",
+    "size": ["100%", "100%"], "layer": 1
+  },
+  "ammo_slot_default": {
+    "type": "image", "texture": "textures/ui/divine_staff/ammo_slot",
+    "size": ["100%", "100%"], "layer": 1
+  },
+  "ammo_slot_selected": {
+    "type": "image", "texture": "textures/ui/divine_staff/ammo_selected",
+    "size": ["100%", "100%"], "layer": 5
+  },
+  "item_renderer": {
+    "type": "custom", "renderer": "inventory_item_renderer", "size": ["100%", "100%"], "layer": 4,
+    "property_bag": {"#item_id_aux": 0}
+  },
+  "touch_main": {
+    "type": "panel", "size": ["100%", "100%"],
+    "controls": [
+      {"viewport": {"type": "panel", "size": ["100%", "100%"], "layer": 0}},
+      {"touch_capture@common.button": {
+        "size": ["100%", "100%"], "$pressed_button_name": "click", "layer": 1,
+        "is_handle_button_move_event": true,
+        "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default": {"type": "panel", "size": ["100%", "100%"], "layer": 1}},
+          {"pressed": {"type": "panel", "size": ["100%", "100%"], "layer": 1}},
+          {"hover": {"type": "panel", "size": ["100%", "100%"], "layer": 1}}
+        ]
+      }},
+      {"panel@divine_staff_hud.panel": {}},
+      {"crosshair": {"type": "image", "texture": "textures/ui/cross_hair", "size": [16, 16], "anchor_from": "center", "anchor_to": "center", "layer": 27}}
+    ]
+  },
+  "tip_main": {
+    "type": "panel", "size": ["100%", "100%"],
+    "controls": [
+      {"mode_tip": {"type": "label", "text": "", "anchor_from": "bottom_middle", "anchor_to": "bottom_middle", "offset": [0, -58], "size": [210, 14], "text_alignment": "center", "shadow": true, "layer": 28, "visible": false}}
+    ]
+  },
+  "panel@common.button": {
+    "$pressed_button_name": "click", "is_handle_button_move_event": true,
+    "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+    "draggable": "both", "contained": false,
+    "anchor_from": "bottom_middle", "anchor_to": "bottom_middle", "size": [66, 18], "offset": [104, -42], "layer": 20,
+    "controls": [
+      {"default": {"type": "panel", "size": ["100%", "100%"], "layer": 0}},
+      {"pressed": {"type": "panel", "size": ["100%", "100%"], "layer": 0}},
+      {"hover": {"type": "panel", "size": ["100%", "100%"], "layer": 0}},
+      {"switch": {
+        "type": "panel", "size": [30, 14], "anchor_from": "bottom_left", "anchor_to": "bottom_left",
+        "$button_text": "divine_staff.switch", "layer": 21,
+        "controls": [
+          {"background@divine_staff_hud.default": {}},
+          {"button_label@divine_staff_hud.button_label": {}}
+        ]
+      }},
+      {"settings": {
+        "type": "panel", "size": [30, 14], "anchor_from": "bottom_right", "anchor_to": "bottom_right",
+        "$button_text": "divine_staff.settings", "layer": 21,
+        "controls": [
+          {"background@divine_staff_hud.default": {}},
+          {"button_label@divine_staff_hud.button_label": {}}
+        ]
+      }}
+    ]
+  },
+  "settings_main": {
+    "type": "screen", "render_game_behind": true, "should_steal_mouse": true, "absorbs_input": true, "is_showing_menu": true,
+    "controls": [{"settings_panel@divine_staff_hud.settings_panel": {}}]
+  },
+  "settings_panel": {
+    "type": "panel", "anchor_from": "center", "anchor_to": "center", "size": [190, 240],
+    "controls": [
+      {"background@divine_staff_hud.settings_background": {"size": ["100%", "100%"]}},
+      {"title": {"type": "label", "text": "divine_staff.settings_title", "anchor_from": "top_middle", "anchor_to": "top_middle", "offset": [0, 12], "size": [120, 14], "text_alignment": "center", "color": [0.08, 0.08, 0.08], "shadow": false, "layer": 3}},
+      {"mode_status": {"type": "label", "text": "divine_staff.mode_one", "anchor_from": "top_left", "anchor_to": "top_left", "offset": [6, 34], "size": [118, 14], "text_alignment": "center", "font_scale_factor": 0.78, "layer": 3, "color": [0.08, 0.08, 0.08], "shadow": false}},
+      {"template_slot@common.button": {
+        "size": [20,20], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [56,55],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_0@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [10,85],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_1@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [29,85],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_2@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [48,85],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_3@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [67,85],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_4@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [86,85],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_5@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [105,85],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_6@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [124,85],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_7@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [143,85],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_8@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [162,85],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_9@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [10,104],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_10@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [29,104],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_11@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [48,104],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_12@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [67,104],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_13@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [86,104],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_14@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [105,104],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_15@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [124,104],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_16@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [143,104],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_17@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [162,104],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_18@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [10,123],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_19@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [29,123],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_20@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [48,123],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_21@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [67,123],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_22@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [86,123],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_23@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [105,123],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_24@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [124,123],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_25@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [143,123],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_26@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [162,123],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_27@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [10,142],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_28@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [29,142],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_29@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [48,142],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_30@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [67,142],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_31@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [86,142],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_32@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [105,142],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_33@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [124,142],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_34@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [143,142],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"inventory_35@common.button": {
+        "size": [18,18], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [162,142],
+        "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [
+          {"default@divine_staff_hud.slot_default": {}}, {"pressed@divine_staff_hud.slot_pressed": {}}, {"hover@divine_staff_hud.slot_hover": {}},
+          {"item@divine_staff_hud.item_renderer": {}}
+        ]
+      }},
+      {"mode_menu@common.button": {
+        "size": [50, 18], "anchor_from": "top_right", "anchor_to": "top_right", "offset": [-10, 30],
+        "$button_text": "divine_staff.select_mode", "$pressed_button_name": "click",
+        "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]
+      }},
+      {"mode_dropdown": {
+        "type": "panel", "anchor_from": "center", "anchor_to": "center", "size": [176, 72], "layer": 20, "visible": false,
+        "controls": [
+          {"dropdown_background@divine_staff_hud.default": {"size": ["100%", "100%"], "layer": 20}},
+          {"mode_0@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [4, 5], "$button_text": "1", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_1@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [25, 5], "$button_text": "2", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_2@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [46, 5], "$button_text": "3", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_3@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [67, 5], "$button_text": "4", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_4@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [88, 5], "$button_text": "5", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_5@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [109, 5], "$button_text": "6", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_6@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [130, 5], "$button_text": "7", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_7@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [151, 5], "$button_text": "8", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_8@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [4, 21], "$button_text": "9", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_9@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [25, 21], "$button_text": "10", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_10@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [46, 21], "$button_text": "11", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_11@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [67, 21], "$button_text": "12", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_12@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [88, 21], "$button_text": "13", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_13@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [109, 21], "$button_text": "14", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_14@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [130, 21], "$button_text": "15", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_15@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [151, 21], "$button_text": "16", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_16@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [4, 37], "$button_text": "17", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_17@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [25, 37], "$button_text": "18", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_18@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [46, 37], "$button_text": "19", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_19@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [67, 37], "$button_text": "20", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_20@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [88, 37], "$button_text": "21", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_21@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [109, 37], "$button_text": "22", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_22@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [130, 37], "$button_text": "23", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_23@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [151, 37], "$button_text": "24", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_24@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [4, 53], "$button_text": "25", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_25@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [25, 53], "$button_text": "26", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_26@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [46, 53], "$button_text": "27", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_27@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [67, 53], "$button_text": "28", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_28@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [88, 53], "$button_text": "29", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_29@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [109, 53], "$button_text": "30", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_30@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [130, 53], "$button_text": "31", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"mode_31@common.button": {"size": [20, 14], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [151, 53], "$button_text": "32", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 22, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}}
+        ]
+      }},
+      {"confirm_panel": {
+        "type": "panel", "anchor_from": "center", "anchor_to": "center", "size": [150, 58], "layer": 40, "visible": false,
+        "controls": [
+          {"background@divine_staff_hud.default": {"size": ["100%", "100%"], "layer": 40}},
+          {"message": {"type": "label", "text": "divine_staff.lock_confirm", "anchor_from": "top_middle", "anchor_to": "top_middle", "offset": [0, 8], "size": [138, 28], "text_alignment": "center", "layer": 42}},
+          {"confirm@common.button": {"size": [54, 16], "anchor_from": "bottom_left", "anchor_to": "bottom_left", "offset": [12, -7], "$button_text": "divine_staff.confirm", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 42, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}},
+          {"cancel@common.button": {"size": [54, 16], "anchor_from": "bottom_right", "anchor_to": "bottom_right", "offset": [-12, -7], "$button_text": "divine_staff.cancel", "$pressed_button_name": "click", "default_control": "default", "pressed_control": "pressed", "hover_control": "hover", "layer": 42, "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]}}
+        ]
+      }},
+      {"previous@common.button": {
+        "size": [30, 20], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [23, 55],
+        "$button_text": "divine_staff.previous", "$pressed_button_name": "click",
+        "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [{"arrow_label@divine_staff_hud.arrow_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]
+      }},
+      {"next@common.button": {
+        "size": [30, 20], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [79, 55],
+        "$button_text": "divine_staff.next", "$pressed_button_name": "click",
+        "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [{"arrow_label@divine_staff_hud.arrow_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]
+      }},
+      {"add@common.button": {
+        "size": [55, 20], "anchor_from": "top_left", "anchor_to": "top_left", "offset": [112, 55],
+        "$button_text": "divine_staff.add", "$pressed_button_name": "click",
+        "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]
+      }},
+      {"close@common.button": {
+        "size": [54, 18], "anchor_from": "bottom_middle", "anchor_to": "bottom_middle", "offset": [0, -15],
+        "$button_text": "divine_staff.close", "$pressed_button_name": "click",
+        "default_control": "default", "pressed_control": "pressed", "hover_control": "hover",
+        "controls": [{"button_label@divine_staff_hud.button_label": {}}, {"default@divine_staff_hud.default": {}}, {"pressed@divine_staff_hud.pressed": {}}, {"hover@divine_staff_hud.hover": {}}]
+      }}
+    ]
+  }
+}

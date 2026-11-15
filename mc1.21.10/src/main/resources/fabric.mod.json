@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "divine_staff",
+  "version": "${version}",
+  "name": "神箭法杖",
+  "description": "神箭法杖、隐踪皮甲与迷宫探索红色线团。",
+  "authors": [
+    "quit5700"
+  ],
+  "license": "All Rights Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "cn.quit5700.divinestaff.DivineStaffMod"
+    ],
+    "client": [
+      "cn.quit5700.divinestaff.DivineStaffClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=${java_version}",
+    "fabric-api": ">=${fabric_version}"
+  },
+  "suggests": {
+    "quick_build": ">=1.1.9-test2"
+  },
+  "mixins": [
+    "divine_staff.mixins.json"
+  ],
+  "icon": "assets/divine_staff/icon.png"
+}

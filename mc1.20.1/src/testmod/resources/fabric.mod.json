@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "divine_staff_tests",
+  "version": "1.0.9",
+  "environment": "server",
+  "entrypoints": {
+    "fabric-gametest": [
+      "cn.quit5700.divinestaff.BatchGameTests",
+      "cn.quit5700.divinestaff.YarnGameTests"
+    ]
+  }
+}

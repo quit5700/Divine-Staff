@@ -12,6 +12,7 @@ public final class DivineStaffClient implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
+        RedYarnClient.initialize();
         EntityRendererRegistry.register(DivineStaffEntities.STAFF_PROJECTILE, ThrownItemRenderer::new);
         ClientPlayNetworking.registerGlobalReceiver(DivineStaffNetworking.OPEN, (client, handler, buf, sender) -> {
             boolean main = buf.readBoolean(); int selected = buf.readVarInt(); int count = Math.max(1, Math.min(32, buf.readVarInt()));
@@ -24,7 +25,7 @@ public final class DivineStaffClient implements ClientModInitializer {
             if (client.player == null) { releaseIfNeeded(); return; }
             boolean holds = client.player.getMainHandItem().is(DivineStaffMod.DIVINE_STAFF)
                     || client.player.getOffhandItem().is(DivineStaffMod.DIVINE_STAFF);
-            boolean down = holds && client.options.keyAttack.isDown();
+            boolean down = holds && !RedYarn.holds(client.player) && client.options.keyAttack.isDown();
             if (down != attacking) {
                 attacking = down;
                 var buf = net.fabricmc.fabric.api.networking.v1.PacketByteBufs.create(); buf.writeBoolean(down);

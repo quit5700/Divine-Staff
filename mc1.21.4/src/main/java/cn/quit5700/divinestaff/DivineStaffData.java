@@ -26,7 +26,7 @@ public final class DivineStaffData {
         for (int i = 0; i < encoded.size() && i < MAX_MODES; i++) {
             Tag stackTag = encoded.getCompound(i).get("Stack");
             result.add(stackTag == null ? ItemStack.EMPTY
-                    : ItemStack.CODEC.parse(NbtOps.INSTANCE, stackTag).result().orElse(ItemStack.EMPTY));
+                    : ItemStack.CODEC.parse(StaffRegistryContext.ops(), stackTag).result().orElse(ItemStack.EMPTY));
         }
         if (result.isEmpty()) result.add(ItemStack.EMPTY);
         return result;
@@ -47,12 +47,19 @@ public final class DivineStaffData {
 
     public static void cycle(ItemStack staff) {
         List<ItemStack> modes = modes(staff);
-        write(staff, modes, (selected(staff) + 1) % modes.size());
+        int current = selected(staff);
+        for (int offset = 1; offset <= modes.size(); offset++) {
+            int next = (current + offset) % modes.size();
+            if (!modes.get(next).isEmpty()) {
+                if (next != current) write(staff, modes, next);
+                return;
+            }
+        }
     }
 
     public static boolean addMode(ItemStack staff) {
         List<ItemStack> modes = modes(staff);
-        if (modes.size() >= MAX_MODES) return false;
+        if (modes.size() >= MAX_MODES || firstEmptyMode(modes) >= 0) return false;
         modes.add(ItemStack.EMPTY);
         write(staff, modes, selected(staff));
         return true;
@@ -74,6 +81,10 @@ public final class DivineStaffData {
         return true;
     }
 
+    public static int firstEmptyMode(List<ItemStack> modes) {
+        for (int i = 0; i < modes.size(); i++) if (modes.get(i).isEmpty()) return i;
+        return -1;
+    }
     private static CompoundTag root(ItemStack staff) {
         CustomData data = staff.getOrDefault(DataComponents.CUSTOM_DATA, CustomData.EMPTY);
         return data.copyTag().getCompound(ROOT);
@@ -86,7 +97,7 @@ public final class DivineStaffData {
             for (ItemStack mode : modes) {
                 CompoundTag entry = new CompoundTag();
                 if (!mode.isEmpty()) {
-                    ItemStack.CODEC.encodeStart(NbtOps.INSTANCE, mode.copyWithCount(1))
+                    ItemStack.CODEC.encodeStart(StaffRegistryContext.ops(), mode.copyWithCount(1))
                             .result().ifPresent(tag -> entry.put("Stack", tag));
                 }
                 list.add(entry);

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "R",
+    "S",
+    "S"
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "S": "minecraft:string"
+  },
+  "result": {
+    "id": "divine_staff:red_yarn",
+    "count": 1
+  }
+}

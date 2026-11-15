@@ -1,0 +1,50 @@
+Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8
+
+> Configure project :
+Fabric Loom: 1.9.2
+
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :jar
+> Task :compileTestJava UP-TO-DATE
+
+> Task :compileTestmodJava
+H:\CodexWork\神箭法杖\mc1.21.4-1.0.9-test2\src\testmod\java\cn\quit5700\divinestaff\BatchGameTests.java:18: 警告: [removal] GameTestHelper 中的 makeMockServerPlayerInLevel() 已过时, 且标记为待删除
+  var connected=h.makeMockServerPlayerInLevel();
+                 ^
+H:\CodexWork\神箭法杖\mc1.21.4-1.0.9-test2\src\testmod\java\cn\quit5700\divinestaff\BatchGameTests.java:53: 警告: [removal] GameTestHelper 中的 makeMockServerPlayerInLevel() 已过时, 且标记为待删除
+  var p=h.makeMockServerPlayerInLevel();var w=h.spawn(EntityType.WITHER,0,2,0);w.setNoAi(true);w.setAlternativeTarget(1,p.getId());
+         ^
+H:\CodexWork\神箭法杖\mc1.21.4-1.0.9-test2\src\testmod\java\cn\quit5700\divinestaff\YarnGameTests.java:20: 警告: [removal] GameTestHelper 中的 makeMockServerPlayerInLevel() 已过时, 且标记为待删除
+  var connected=h.makeMockServerPlayerInLevel();
+                 ^
+3 个警告
+
+> Task :processIncludeJars
+> Task :sourcesJar
+> Task :processTestResources NO-SOURCE
+> Task :testClasses UP-TO-DATE
+> Task :syncAsciiTestOutputs UP-TO-DATE
+
+> Task :test
+Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8
+
+> Task :validateAccessWidener NO-SOURCE
+> Task :check
+> Task :remapJar
+> Task :remapSourcesJar
+> Task :assemble
+> Task :build
+> Task :copyDistribution
+
+[Incubating] Problems report is available at: file:///H:/CodexWork/%E7%A5%9E%E7%AE%AD%E6%B3%95%E6%9D%96/mc1.21.4-1.0.9-test2/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 16s
+12 actionable tasks: 8 executed, 4 up-to-date

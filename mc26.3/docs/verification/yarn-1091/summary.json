@@ -1,0 +1,24 @@
+{
+  "minecraft": "26.3",
+  "version": "1.0.9-test1",
+  "installed_runtime": "G:\\game\\mcfabric\\.minecraft\\versions\\26.3-Fabric\\mods\\divine-staff-1.0.9-test1-mc26.3-fabric.jar",
+  "sha256": "1b21cb1f9e2b4b86f0f278a4adaded089847c89d52239612e780e21974b93728",
+  "unit_tests": 47,
+  "game_tests": {
+    "absent": 16,
+    "present": 16
+  },
+  "quick_build_tested": "1.1.9-test18",
+  "loader": "0.19.5",
+  "api": "0.163.0+26.3",
+  "java": 25,
+  "loom": "1.17.21",
+  "yarn_mappings": "not used; official unmapped names",
+  "runtime_client_visual_verified": false,
+  "backups": [
+    {
+      "path": "C:\\Users\\quit5700\\Documents\\mc模组\\神明法杖独立维护\\backups\\1.0.9-test1_20261105\\26.3\\divine-staff-1.0.8-test2-mc26.3-fabric.jar",
+      "sha256": "d243204cf99d1ef42641a0663b96846f9a36850408e98003fc5974b5e7f3676a"
+    }
+  ]
+}

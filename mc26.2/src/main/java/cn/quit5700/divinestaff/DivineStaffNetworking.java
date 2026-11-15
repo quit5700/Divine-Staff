@@ -40,7 +40,10 @@ public final class DivineStaffNetworking {
         if (!staff.is(DivineStaffMod.DIVINE_STAFF)) return;
         switch (payload.action) {
             case 0 -> {
-                if (!DivineStaffData.selectedTemplate(staff).isEmpty() && DivineStaffData.addMode(staff)) {
+                int empty = DivineStaffData.firstEmptyMode(DivineStaffData.modes(staff));
+                if (empty >= 0) {
+                    DivineStaffData.select(staff, empty);
+                } else if (DivineStaffData.addMode(staff)) {
                     DivineStaffData.select(staff, DivineStaffData.modes(staff).size() - 1);
                 }
             }
@@ -62,6 +65,7 @@ public final class DivineStaffNetworking {
     }
 
     private static void charge(ServerPlayer player, ChargePayload payload) {
+        if (RedYarn.holds(player)) { CHARGE_START.remove(player.getUUID()); return; }
         if (payload.pressed) {
             if (holdsStaff(player)) CHARGE_START.putIfAbsent(player.getUUID(), player.level().getGameTime());
             return;

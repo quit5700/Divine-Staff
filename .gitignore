@@ -1,9 +1,8 @@
-.gradle/
-build/
-run/
+**/.gradle/
+**/build/
+**/dist/
+**/run/
+**/logs/
+**/crash-reports/
 .idea/
 *.iml
-logs/
-crash-reports/
-mc26.2/dist/divine-staff-1.0.0-*.jar
-mc26.2/dist/divine-staff-1.0.1-*.jar

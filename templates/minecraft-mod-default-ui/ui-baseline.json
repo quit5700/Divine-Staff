@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "name": "Minecraft 模组默认 UI 基线",
+  "verified_date": "2026-09-03",
+  "verified_source": "神明法杖网易基岩版",
+  "applicability": "所有存在适用自定义界面的后续 Minecraft 模组",
+  "visual": {
+    "settings_background": "原版物品栏风格浅灰背景",
+    "button_style": "浅色原版风格九宫格按钮",
+    "button_text_color": [0.08, 0.08, 0.08],
+    "button_text_alignment": "center",
+    "inventory_slot_style": "深灰凹陷物品格",
+    "selected_ammo_glow_by_default": false
+  },
+  "hud": {
+    "long_press_seconds": 0.6,
+    "drag_axis": "both",
+    "save_position_on_release": true,
+    "restore_position_on_next_run": true,
+    "input_owner": "单一原生可拖动父控件",
+    "visual_children_interactive": false,
+    "world_action_must_not_receive_button_input": true
+  },
+  "locales": [
+    "en_us",
+    "zh_cn",
+    "zh_tw",
+    "ja_jp",
+    "ko_kr",
+    "de_de",
+    "fr_fr",
+    "es_es"
+  ],
+  "platforms": {
+    "netease_bedrock": "复用模板材质和参考结构，并替换命名空间、翻译键及业务回调",
+    "java_fabric": "使用目标版本 Screen/Widget 接口重建相同视觉与交互",
+    "other": "使用平台官方接口实现；不完整时必须提前说明差异"
+  }
+}
