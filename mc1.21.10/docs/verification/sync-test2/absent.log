@@ -3,40 +3,40 @@ Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstd
 > Configure project :
 Fabric Loom: 1.11.8
 
-duplicate input class net/fabricmc/fabric/mixin/gametest/server/package-info, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9-test2\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
-duplicate input class net/fabricmc/fabric/mixin/gametest/server/MainMixin, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9-test2\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
-duplicate input class net/fabricmc/fabric/mixin/gametest/package-info, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9-test2\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
-duplicate input class net/fabricmc/fabric/mixin/gametest/TestServerMixin, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9-test2\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
-duplicate input class net/fabricmc/fabric/mixin/gametest/StructureTemplateManagerMixin, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9-test2\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
-duplicate input class net/fabricmc/fabric/mixin/gametest/RegistryLoaderMixin, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9-test2\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
-duplicate input class net/fabricmc/fabric/impl/gametest/package-info, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9-test2\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
-duplicate input class net/fabricmc/fabric/impl/gametest/TestAnnotationLocator, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9-test2\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
-duplicate input class net/fabricmc/fabric/impl/gametest/TestAnnotationLocator$TestMethod, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9-test2\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
-duplicate input class net/fabricmc/fabric/impl/gametest/SavingXmlReportingTestCompletionListener, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9-test2\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
-duplicate input class net/fabricmc/fabric/impl/gametest/GameTestSystemProperties, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9-test2\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
-duplicate input class net/fabricmc/fabric/impl/gametest/FabricGameTestRunner, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9-test2\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
-duplicate input class net/fabricmc/fabric/impl/gametest/FabricGameTestModInitializer, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9-test2\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
-duplicate input class net/fabricmc/fabric/api/gametest/v1/GameTest, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9-test2\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
-duplicate input class net/fabricmc/fabric/api/gametest/v1/CustomTestMethodInvoker, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9-test2\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
+duplicate input class net/fabricmc/fabric/mixin/gametest/server/package-info, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
+duplicate input class net/fabricmc/fabric/mixin/gametest/server/MainMixin, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
+duplicate input class net/fabricmc/fabric/mixin/gametest/package-info, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
+duplicate input class net/fabricmc/fabric/mixin/gametest/TestServerMixin, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
+duplicate input class net/fabricmc/fabric/mixin/gametest/StructureTemplateManagerMixin, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
+duplicate input class net/fabricmc/fabric/mixin/gametest/RegistryLoaderMixin, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
+duplicate input class net/fabricmc/fabric/impl/gametest/package-info, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
+duplicate input class net/fabricmc/fabric/impl/gametest/TestAnnotationLocator, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
+duplicate input class net/fabricmc/fabric/impl/gametest/TestAnnotationLocator$TestMethod, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
+duplicate input class net/fabricmc/fabric/impl/gametest/SavingXmlReportingTestCompletionListener, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
+duplicate input class net/fabricmc/fabric/impl/gametest/GameTestSystemProperties, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
+duplicate input class net/fabricmc/fabric/impl/gametest/FabricGameTestRunner, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
+duplicate input class net/fabricmc/fabric/impl/gametest/FabricGameTestModInitializer, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
+duplicate input class net/fabricmc/fabric/api/gametest/v1/GameTest, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
+duplicate input class net/fabricmc/fabric/api/gametest/v1/CustomTestMethodInvoker, from H:\CodexWork\q5-gradle-cache\caches\modules-2\files-2.1\net.fabricmc.fabric-api\fabric-gametest-api-v1\3.1.21+33df5e6e6f\21c9af8da0e076ca8d3222defa834cbd01886e9b\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar and H:\CodexWork\神箭法杖\mc1.21.10-1.0.9\verification-libs\fabric-gametest-api-v1-3.1.21+33df5e6e6f.jar
 
 > Configure project :
 :remapping sources
 
 > Task :compileJava
-注: H:\CodexWork\神箭法杖\mc1.21.10-1.0.9-test2\src\client\java\cn\quit5700\divinestaff\DivineStaffClient.java使用或覆盖了已过时的 API。
+注: H:\CodexWork\神箭法杖\mc1.21.10-1.0.9\src\client\java\cn\quit5700\divinestaff\DivineStaffClient.java使用或覆盖了已过时的 API。
 注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
 
 > Task :processResources
 > Task :classes
 
 > Task :compileTestmodJava
-H:\CodexWork\神箭法杖\mc1.21.10-1.0.9-test2\src\testmod\java\cn\quit5700\divinestaff\BatchGameTests.java:17: 警告: [removal] GameTestHelper 中的 makeMockServerPlayerInLevel() 已过时, 且标记为待删除
+H:\CodexWork\神箭法杖\mc1.21.10-1.0.9\src\testmod\java\cn\quit5700\divinestaff\BatchGameTests.java:17: 警告: [removal] GameTestHelper 中的 makeMockServerPlayerInLevel() 已过时, 且标记为待删除
   var connected=h.makeMockServerPlayerInLevel();
                  ^
-H:\CodexWork\神箭法杖\mc1.21.10-1.0.9-test2\src\testmod\java\cn\quit5700\divinestaff\BatchGameTests.java:52: 警告: [removal] GameTestHelper 中的 makeMockServerPlayerInLevel() 已过时, 且标记为待删除
+H:\CodexWork\神箭法杖\mc1.21.10-1.0.9\src\testmod\java\cn\quit5700\divinestaff\BatchGameTests.java:52: 警告: [removal] GameTestHelper 中的 makeMockServerPlayerInLevel() 已过时, 且标记为待删除
   var p=h.makeMockServerPlayerInLevel();var w=h.spawn(EntityType.WITHER,0,2,0);w.setNoAi(true);w.setAlternativeTarget(1,p.getId());
          ^
-H:\CodexWork\神箭法杖\mc1.21.10-1.0.9-test2\src\testmod\java\cn\quit5700\divinestaff\YarnGameTests.java:17: 警告: [removal] GameTestHelper 中的 makeMockServerPlayerInLevel() 已过时, 且标记为待删除
+H:\CodexWork\神箭法杖\mc1.21.10-1.0.9\src\testmod\java\cn\quit5700\divinestaff\YarnGameTests.java:17: 警告: [removal] GameTestHelper 中的 makeMockServerPlayerInLevel() 已过时, 且标记为待删除
   var connected=h.makeMockServerPlayerInLevel();
                  ^
 3 个警告
@@ -50,10 +50,10 @@ H:\CodexWork\神箭法杖\mc1.21.10-1.0.9-test2\src\testmod\java\cn\quit5700\div
 
 > Task :runGameTest
 Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Djava.io.tmpdir=H:/CodexWork/staff-tmp
-[17:28:44] [main/INFO] (FabricLoader/GameProvider) Loading Minecraft 1.21.10 with Fabric Loader 0.18.1
-[17:28:44] [main/INFO] (FabricLoader) Loading 44 mods:
-	- divine_staff 1.0.9-test2
-	- divine_staff_tests 1.0.9-test2
+[00:41:00] [main/INFO] (FabricLoader/GameProvider) Loading Minecraft 1.21.10 with Fabric Loader 0.18.1
+[00:41:01] [main/INFO] (FabricLoader) Loading 44 mods:
+	- divine_staff 1.0.9
+	- divine_staff_tests 1.0.9
 	- fabric-api 0.138.4+1.21.10
 	- fabric-api-base 1.0.0+14b92d896f
 	- fabric-api-lookup-api-v1 1.6.106+d17682156f
@@ -96,11 +96,11 @@ Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstd
 	- java 21
 	- minecraft 1.21.10
 	- mixinextras 0.5.0
-[17:28:44] [main/INFO] (FabricLoader/Mixin) SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/H:/CodexWork/q5-gradle-cache/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.16.5+mixin.0.8.7/80fc3a9f592673cea87f4cd702f87991c6c9fe4d/sponge-mixin-0.16.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
-[17:28:44] [main/INFO] (FabricLoader/Mixin) Loaded Fabric development mappings for mixin remapper!
-[17:28:44] [main/INFO] (FabricLoader/Mixin) Compatibility level set to JAVA_21
-[17:28:45] [main/INFO] (FabricLoader/MixinExtras|Service) Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
-[17:28:54] [main/ERROR] (Minecraft) Failed to load properties from file: server.properties
+[00:41:01] [main/INFO] (FabricLoader/Mixin) SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/H:/CodexWork/q5-gradle-cache/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.16.5+mixin.0.8.7/80fc3a9f592673cea87f4cd702f87991c6c9fe4d/sponge-mixin-0.16.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[00:41:02] [main/INFO] (FabricLoader/Mixin) Loaded Fabric development mappings for mixin remapper!
+[00:41:02] [main/INFO] (FabricLoader/Mixin) Compatibility level set to JAVA_21
+[00:41:04] [main/INFO] (FabricLoader/MixinExtras|Service) Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+[00:41:21] [main/ERROR] (Minecraft) Failed to load properties from file: server.properties
 java.nio.file.NoSuchFileException: server.properties
 	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:85) ~[?:?]
 	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103) ~[?:?]
@@ -118,51 +118,52 @@ java.nio.file.NoSuchFileException: server.properties
 	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72) [fabric-loader-0.18.1.jar:?]
 	at net.fabricmc.loader.impl.launch.knot.KnotServer.main(KnotServer.java:23) [fabric-loader-0.18.1.jar:?]
 	at net.fabricmc.devlaunchinjector.Main.main(Main.java:86) [dev-launch-injector-0.2.1+build.8.jar:?]
-[17:28:54] [main/INFO] (Minecraft) Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
-[17:28:54] [main/INFO] (FabricGameTestRunner) Starting test server
-[17:28:56] [main/INFO] (Minecraft) Loaded 1464 recipes
-[17:28:56] [main/INFO] (Minecraft) Loaded 1576 advancements
-[17:28:56] [main/INFO] (BiomeModificationImpl) Applied 0 biome modifications to 0 of 65 new biomes in 1.280 ms
-[17:28:57] [Server thread/INFO] (Minecraft) Selecting global world spawn...
-[17:28:57] [Server thread/INFO] (Minecraft) Loading 0 persistent chunks...
-[17:28:57] [Server thread/INFO] (Minecraft) Preparing spawn area: 100%
-[17:28:57] [Server thread/INFO] (Minecraft) Time elapsed: 445 ms
-[17:28:57] [Server thread/INFO] (Minecraft) Started game test server
-[17:28:57] [Server thread/INFO] (Minecraft) 14 tests are now running at position -2586976, -59, 11605622!
-[17:28:58] [Server thread/INFO] (Minecraft) Running test environment 'minecraft:default' batch 0 (14 tests)...
-[17:28:59] [Server thread/INFO] (Minecraft) test-mock-player[embedded] logged in with entity id 9 at (0.0, 0.0, 0.0)
-[17:28:59] [Server thread/INFO] (Minecraft) test-mock-player joined the game
-[17:28:59] [Server thread/INFO] (Minecraft) test-mock-player[embedded] logged in with entity id 20 at (0.0, 0.0, 0.0)
-[17:28:59] [Server thread/INFO] (Minecraft) test-mock-player joined the game
-[17:28:59] [Server thread/INFO] (Minecraft) test-mock-player[embedded] logged in with entity id 25 at (0.0, 0.0, 0.0)
-[17:28:59] [Server thread/INFO] (Minecraft) test-mock-player joined the game
-[17:28:59] [Server thread/INFO] (Minecraft) test-mock-player[embedded] logged in with entity id 28 at (0.0, 0.0, 0.0)
-[17:28:59] [Server thread/INFO] (Minecraft) test-mock-player joined the game
-[17:28:59] [Server thread/INFO] (Minecraft) test-mock-player[embedded] logged in with entity id 31 at (0.0, 0.0, 0.0)
-[17:28:59] [Server thread/INFO] (Minecraft) test-mock-player joined the game
-[17:28:59] [Server thread/INFO] (Minecraft) [++++++++++++++]
-[17:28:59] [Server thread/INFO] (Minecraft) ========= 14 GAME TESTS COMPLETE IN 2.313 s ======================
-[17:28:59] [Server thread/INFO] (Minecraft) All 14 required tests passed :)
-[17:28:59] [Server thread/INFO] (Minecraft) ====================================================
-[17:28:59] [Server thread/INFO] (Minecraft) Stopping server
-[17:28:59] [Server thread/INFO] (Minecraft) Saving players
-[17:29:00] [Server thread/INFO] (Minecraft) test-mock-player lost connection: Server closed
-[17:29:00] [Server thread/INFO] (Minecraft) test-mock-player left the game
-[17:29:00] [Server thread/INFO] (Minecraft) test-mock-player lost connection: Server closed
-[17:29:00] [Server thread/INFO] (Minecraft) test-mock-player left the game
-[17:29:00] [Server thread/INFO] (Minecraft) test-mock-player lost connection: Server closed
-[17:29:00] [Server thread/INFO] (Minecraft) test-mock-player left the game
-[17:29:00] [Server thread/INFO] (Minecraft) Saving worlds
-[17:29:01] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[Test Level]'/minecraft:overworld
-[17:29:03] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[Test Level]'/minecraft:the_end
-[17:29:03] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[Test Level]'/minecraft:the_nether
-[17:29:03] [Server thread/INFO] (Minecraft) ThreadedAnvilChunkStorage (world): All chunks are saved
-[17:29:03] [Server thread/INFO] (Minecraft) ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[17:29:03] [Server thread/INFO] (Minecraft) ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[17:29:03] [Server thread/INFO] (Minecraft) ThreadedAnvilChunkStorage: All dimensions are saved
-[17:29:03] [Server thread/INFO] (Minecraft) Game test server shutting down
+[00:41:21] [main/INFO] (Minecraft) Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[00:41:22] [main/INFO] (FabricGameTestRunner) Starting test server
+[00:41:24] [main/INFO] (Minecraft) Loaded 1464 recipes
+[00:41:24] [main/INFO] (Minecraft) Loaded 1576 advancements
+[00:41:24] [main/INFO] (BiomeModificationImpl) Applied 0 biome modifications to 0 of 65 new biomes in 1.569 ms
+[00:41:25] [Server thread/INFO] (Minecraft) Selecting global world spawn...
+[00:41:25] [Server thread/INFO] (Minecraft) Loading 0 persistent chunks...
+[00:41:25] [Server thread/INFO] (Minecraft) Preparing spawn area: 100%
+[00:41:25] [Server thread/INFO] (Minecraft) Time elapsed: 608 ms
+[00:41:25] [Server thread/INFO] (Minecraft) Started game test server
+[00:41:25] [Server thread/INFO] (Minecraft) 14 tests are now running at position -7258459, -59, -11332394!
+[00:41:27] [Server thread/INFO] (Minecraft) Running test environment 'minecraft:default' batch 0 (14 tests)...
+[00:41:27] [Server thread/INFO] (Minecraft) test-mock-player[embedded] logged in with entity id 2 at (0.0, 0.0, 0.0)
+[00:41:28] [Server thread/INFO] (Minecraft) test-mock-player joined the game
+[00:41:28] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 2140ms or 42 ticks behind
+[00:41:28] [Server thread/INFO] (Minecraft) test-mock-player[embedded] logged in with entity id 16 at (0.0, 0.0, 0.0)
+[00:41:28] [Server thread/INFO] (Minecraft) test-mock-player joined the game
+[00:41:28] [Server thread/INFO] (Minecraft) test-mock-player[embedded] logged in with entity id 21 at (0.0, 0.0, 0.0)
+[00:41:28] [Server thread/INFO] (Minecraft) test-mock-player joined the game
+[00:41:28] [Server thread/INFO] (Minecraft) test-mock-player[embedded] logged in with entity id 28 at (0.0, 0.0, 0.0)
+[00:41:28] [Server thread/INFO] (Minecraft) test-mock-player joined the game
+[00:41:28] [Server thread/INFO] (Minecraft) test-mock-player[embedded] logged in with entity id 30 at (0.0, 0.0, 0.0)
+[00:41:28] [Server thread/INFO] (Minecraft) test-mock-player joined the game
+[00:41:28] [Server thread/INFO] (Minecraft) [++++++++++++++]
+[00:41:28] [Server thread/INFO] (Minecraft) ========= 14 GAME TESTS COMPLETE IN 2.889 s ======================
+[00:41:28] [Server thread/INFO] (Minecraft) All 14 required tests passed :)
+[00:41:28] [Server thread/INFO] (Minecraft) ====================================================
+[00:41:28] [Server thread/INFO] (Minecraft) Stopping server
+[00:41:28] [Server thread/INFO] (Minecraft) Saving players
+[00:41:29] [Server thread/INFO] (Minecraft) test-mock-player lost connection: Server closed
+[00:41:29] [Server thread/INFO] (Minecraft) test-mock-player left the game
+[00:41:29] [Server thread/INFO] (Minecraft) test-mock-player lost connection: Server closed
+[00:41:29] [Server thread/INFO] (Minecraft) test-mock-player left the game
+[00:41:29] [Server thread/INFO] (Minecraft) test-mock-player lost connection: Server closed
+[00:41:29] [Server thread/INFO] (Minecraft) test-mock-player left the game
+[00:41:29] [Server thread/INFO] (Minecraft) Saving worlds
+[00:41:30] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[Test Level]'/minecraft:overworld
+[00:41:40] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[Test Level]'/minecraft:the_nether
+[00:41:40] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[Test Level]'/minecraft:the_end
+[00:41:40] [Server thread/INFO] (Minecraft) ThreadedAnvilChunkStorage (world): All chunks are saved
+[00:41:40] [Server thread/INFO] (Minecraft) ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[00:41:40] [Server thread/INFO] (Minecraft) ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[00:41:40] [Server thread/INFO] (Minecraft) ThreadedAnvilChunkStorage: All dimensions are saved
+[00:41:40] [Server thread/INFO] (Minecraft) Game test server shutting down
 
-[Incubating] Problems report is available at: file:///H:/CodexWork/%E7%A5%9E%E7%AE%AD%E6%B3%95%E6%9D%96/mc1.21.10-1.0.9-test2/build/reports/problems/problems-report.html
+[Incubating] Problems report is available at: file:///H:/CodexWork/%E7%A5%9E%E7%AE%AD%E6%B3%95%E6%9D%96/mc1.21.10-1.0.9/build/reports/problems/problems-report.html
 
 Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
 
@@ -170,5 +171,5 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 1m 28s
+BUILD SUCCESSFUL in 2m 21s
 8 actionable tasks: 8 executed

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cn.quit5700.divinestaff.YarnViewTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-02T16:40:48.512Z" hostname="QUIT5700" time="0.013">
+  <properties/>
+  <testcase name="differentDirectionsInSameCellRotateEvenWithoutIdenticalEdges()" classname="cn.quit5700.divinestaff.YarnViewTest" time="0.004"/>
+  <testcase name="onlyTheOverlappedCellCyclesAndNegativeBoundariesAreSplit()" classname="cn.quit5700.divinestaff.YarnViewTest" time="0.001"/>
+  <testcase name="dimensionsAndVerticalBlocksDoNotShareAnOverlapCycle()" classname="cn.quit5700.divinestaff.YarnViewTest" time="0.0"/>
+  <testcase name="recoveryRemovesOnlyTheOwnerAndSelectedColor()" classname="cn.quit5700.divinestaff.YarnViewTest" time="0.001"/>
+  <testcase name="solidUpgradeDoesNotLeaveGhostColorsOrDuplicateSegments()" classname="cn.quit5700.divinestaff.YarnViewTest" time="0.001"/>
+  <testcase name="everyColorGetsExactlyFortyTicksAndDuplicatesDoNotAddTime()" classname="cn.quit5700.divinestaff.YarnViewTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

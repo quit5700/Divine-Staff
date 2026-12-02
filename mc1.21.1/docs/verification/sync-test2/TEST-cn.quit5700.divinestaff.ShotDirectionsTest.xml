@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="cn.quit5700.divinestaff.ShotDirectionsTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-11-14T15:15:10" hostname="QUIT5700" time="0.006">
+<testsuite name="cn.quit5700.divinestaff.ShotDirectionsTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-11-15T16:48:46" hostname="QUIT5700" time="0.011">
   <properties/>
-  <testcase name="tripleTntDirectionsAreDistinctAndKeepFullSpeed()" classname="cn.quit5700.divinestaff.ShotDirectionsTest" time="0.006"/>
+  <testcase name="tripleTntDirectionsAreDistinctAndKeepFullSpeed()" classname="cn.quit5700.divinestaff.ShotDirectionsTest" time="0.011"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

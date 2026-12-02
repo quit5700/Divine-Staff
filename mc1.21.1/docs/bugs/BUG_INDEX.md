@@ -20,3 +20,5 @@
 - [BUG-RELEASE-FIXTURE-109](BUG-RELEASE-FIXTURE-109.md)：正式版批次联动依赖在外部更新后原路径失效，固定测试副本防止再次受瞬时文件名影响。
 
 - [BUG-RELEASE-REPORTS-109](BUG-RELEASE-REPORTS-109.md)：正式归档误用历史报告名称，使用本批次实际源码差异报告并前置检查交付输入。
+
+- [BUG-COLOR-1101](BUG-COLOR-1101.md)：七色公开路线、2秒轮换与构建/翻译契约防回归。

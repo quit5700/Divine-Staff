@@ -1,0 +1,58 @@
+﻿[
+    {
+        "file":  "H:\\CodexWork\\神箭法杖\\20261122_彩色线团\\check_ps51.ps1",
+        "valid":  true
+    },
+    {
+        "file":  "H:\\CodexWork\\神箭法杖\\20261122_彩色线团\\finish_build.ps1",
+        "valid":  true
+    },
+    {
+        "file":  "H:\\CodexWork\\神箭法杖\\20261122_彩色线团\\validate_all.ps1",
+        "valid":  true
+    },
+    {
+        "file":  "H:\\CodexWork\\神箭法杖\\20261122_彩色线团\\validate_quick.ps1",
+        "valid":  true
+    },
+    {
+        "file":  "H:\\CodexWork\\神箭法杖\\最新源码\\mc1.20.1-1.0.10-test1\\build.ps1",
+        "valid":  true
+    },
+    {
+        "file":  "H:\\CodexWork\\神箭法杖\\最新源码\\mc1.20.4-1.0.10-test1\\build.ps1",
+        "valid":  true
+    },
+    {
+        "file":  "H:\\CodexWork\\神箭法杖\\最新源码\\mc1.21.1-1.0.10-test1\\build.ps1",
+        "valid":  true
+    },
+    {
+        "file":  "H:\\CodexWork\\神箭法杖\\最新源码\\mc1.21.10-1.0.10-test1\\build.ps1",
+        "valid":  true
+    },
+    {
+        "file":  "H:\\CodexWork\\神箭法杖\\最新源码\\mc1.21.11-1.0.10-test1\\build.ps1",
+        "valid":  true
+    },
+    {
+        "file":  "H:\\CodexWork\\神箭法杖\\最新源码\\mc1.21.4-1.0.10-test1\\build.ps1",
+        "valid":  true
+    },
+    {
+        "file":  "H:\\CodexWork\\神箭法杖\\最新源码\\mc1.21.8-1.0.10-test1\\build.ps1",
+        "valid":  true
+    },
+    {
+        "file":  "H:\\CodexWork\\神箭法杖\\最新源码\\mc26.1.2-1.0.10-test1\\build.ps1",
+        "valid":  true
+    },
+    {
+        "file":  "H:\\CodexWork\\神箭法杖\\最新源码\\mc26.2-1.0.10-test1\\build.ps1",
+        "valid":  true
+    },
+    {
+        "file":  "H:\\CodexWork\\神箭法杖\\最新源码\\mc26.3-1.0.10-test1\\build.ps1",
+        "valid":  true
+    }
+]

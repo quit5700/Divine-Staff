@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="cn.quit5700.divinestaff.DivineStaffContractTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-11-15T09:27:29.139Z" hostname="QUIT5700" time="0.022">
+<testsuite name="cn.quit5700.divinestaff.DivineStaffContractTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-11-15T16:39:12.016Z" hostname="QUIT5700" time="0.028">
   <properties/>
-  <testcase name="modesAreLimitedLockedAndPersistedOnStaff()" classname="cn.quit5700.divinestaff.DivineStaffContractTest" time="0.002"/>
+  <testcase name="modesAreLimitedLockedAndPersistedOnStaff()" classname="cn.quit5700.divinestaff.DivineStaffContractTest" time="0.004"/>
   <testcase name="modeNamesIncludeTheirConfiguredItemAndFitTheButton()" classname="cn.quit5700.divinestaff.DivineStaffContractTest" time="0.001"/>
   <testcase name="emptyModeCannotAddAndSuccessfulAddSelectsTheNewMode()" classname="cn.quit5700.divinestaff.DivineStaffContractTest" time="0.002"/>
   <testcase name="firingConsumesInventoryButNeverTemplate()" classname="cn.quit5700.divinestaff.DivineStaffContractTest" time="0.001"/>
-  <testcase name="tntUsesItsYawOffsetForEveryShot()" classname="cn.quit5700.divinestaff.DivineStaffContractTest" time="0.001"/>
-  <testcase name="arrowsUseTheVanillaArrowItemFactoryWithTheStaffAsWeapon()" classname="cn.quit5700.divinestaff.DivineStaffContractTest" time="0.001"/>
-  <testcase name="modeSwitchCooldownIsIndependentFromFiringCooldown()" classname="cn.quit5700.divinestaff.DivineStaffContractTest" time="0.0"/>
-  <testcase name="allLanguagesHaveSameKeys()" classname="cn.quit5700.divinestaff.DivineStaffContractTest" time="0.009"/>
+  <testcase name="tntUsesItsYawOffsetForEveryShot()" classname="cn.quit5700.divinestaff.DivineStaffContractTest" time="0.0"/>
+  <testcase name="arrowsUseTheVanillaArrowItemFactoryWithTheStaffAsWeapon()" classname="cn.quit5700.divinestaff.DivineStaffContractTest" time="0.0"/>
+  <testcase name="modeSwitchCooldownIsIndependentFromFiringCooldown()" classname="cn.quit5700.divinestaff.DivineStaffContractTest" time="0.001"/>
+  <testcase name="allLanguagesHaveSameKeys()" classname="cn.quit5700.divinestaff.DivineStaffContractTest" time="0.01"/>
   <testcase name="attackIsReservedForChargingAndCannotBreakBlocks()" classname="cn.quit5700.divinestaff.DivineStaffContractTest" time="0.001"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>

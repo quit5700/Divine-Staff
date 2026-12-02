@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="cn.quit5700.divinestaff.QuickBuildPageCompatTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-15T09:25:45.978Z" hostname="QUIT5700" time="0.007">
+<testsuite name="cn.quit5700.divinestaff.QuickBuildPageCompatTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-15T16:26:35.472Z" hostname="QUIT5700" time="0.011">
   <properties/>
   <testcase name="apiReceivesBothActualIdsAndOrder()" classname="cn.quit5700.divinestaff.QuickBuildPageCompatTest" time="0.003"/>
   <testcase name="incompatibleSignatureFallsBack()" classname="cn.quit5700.divinestaff.QuickBuildPageCompatTest" time="0.001"/>
-  <testcase name="missingModNeverLoadsItsClasses()" classname="cn.quit5700.divinestaff.QuickBuildPageCompatTest" time="0.0"/>
-  <testcase name="olderModWithoutApiFallsBack()" classname="cn.quit5700.divinestaff.QuickBuildPageCompatTest" time="0.0"/>
+  <testcase name="missingModNeverLoadsItsClasses()" classname="cn.quit5700.divinestaff.QuickBuildPageCompatTest" time="0.001"/>
+  <testcase name="olderModWithoutApiFallsBack()" classname="cn.quit5700.divinestaff.QuickBuildPageCompatTest" time="0.001"/>
   <testcase name="futureApiFallsBack()" classname="cn.quit5700.divinestaff.QuickBuildPageCompatTest" time="0.001"/>
   <testcase name="callerErrorsAreNotSilentlySwallowed()" classname="cn.quit5700.divinestaff.QuickBuildPageCompatTest" time="0.001"/>
   <system-out><![CDATA[]]></system-out>

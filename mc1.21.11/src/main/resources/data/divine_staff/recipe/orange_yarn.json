@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RC",
+    "S ",
+    "S "
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "S": "minecraft:string",
+    "C": "minecraft:copper_ingot"
+  },
+  "result": {
+    "id": "divine_staff:orange_yarn",
+    "count": 1
+  }
+}

@@ -2,9 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "pattern": [
-    "R",
-    "S",
-    "S"
+    "RC",
+    "S ",
+    "S "
   ],
   "key": {
     "R": {
@@ -12,6 +12,9 @@
     },
     "S": {
       "item": "minecraft:string"
+    },
+    "C": {
+      "item": "minecraft:redstone"
     }
   },
   "result": {

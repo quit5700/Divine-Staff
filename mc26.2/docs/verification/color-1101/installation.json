@@ -1,0 +1,18 @@
+[
+  {
+    "minecraft": "26.2",
+    "instance": "26.2",
+    "target": "G:\\game\\mcfabric\\.minecraft\\versions\\26.2\\mods\\divine-staff-1.0.10-test1-mc26.2-fabric.jar",
+    "version": "1.0.10-test1",
+    "sha256": "727bff501adbf6b762cdaca2560f7f642fea221a622ecb6c5785dcaf7bf7aa6d",
+    "backups": [
+      {
+        "original": "G:\\game\\mcfabric\\.minecraft\\versions\\26.2\\mods\\divine-staff-1.0.9-mc26.2-fabric.jar",
+        "backup": "H:\\CodexWork\\神箭法杖\\测试交付\\1.0.10-test1\\mc26.2\\安装前备份\\26.2\\divine-staff-1.0.9-mc26.2-fabric.jar",
+        "sha256": "4cbde7b191837fc4b3ca7f15eedcfcd50cf4b6f073af9cc7eb40506f37ce6e24"
+      }
+    ],
+    "unrelated_mod_files_unchanged": 32,
+    "source_jar_not_installed": true
+  }
+]

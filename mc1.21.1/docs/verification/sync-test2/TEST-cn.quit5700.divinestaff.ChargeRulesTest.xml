@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="cn.quit5700.divinestaff.ChargeRulesTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-14T15:15:03" hostname="QUIT5700" time="0.067">
+<testsuite name="cn.quit5700.divinestaff.ChargeRulesTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-15T16:48:40" hostname="QUIT5700" time="0.018">
   <properties/>
-  <testcase name="everyLongerChargeRemainsTripleShot()" classname="cn.quit5700.divinestaff.ChargeRulesTest" time="0.047"/>
-  <testcase name="fifteenTicksIsSingleShot()" classname="cn.quit5700.divinestaff.ChargeRulesTest" time="0.001"/>
-  <testcase name="sixteenTicksIsTripleShot()" classname="cn.quit5700.divinestaff.ChargeRulesTest" time="0.002"/>
+  <testcase name="everyLongerChargeRemainsTripleShot()" classname="cn.quit5700.divinestaff.ChargeRulesTest" time="0.015"/>
+  <testcase name="fifteenTicksIsSingleShot()" classname="cn.quit5700.divinestaff.ChargeRulesTest" time="0.0"/>
+  <testcase name="sixteenTicksIsTripleShot()" classname="cn.quit5700.divinestaff.ChargeRulesTest" time="0.0"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

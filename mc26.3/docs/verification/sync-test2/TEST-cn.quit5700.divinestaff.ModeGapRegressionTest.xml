@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="cn.quit5700.divinestaff.ModeGapRegressionTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-15T09:25:40.716Z" hostname="QUIT5700" time="5.245">
+<testsuite name="cn.quit5700.divinestaff.ModeGapRegressionTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-15T16:25:40.772Z" hostname="QUIT5700" time="54.678">
   <properties/>
-  <testcase name="thirtyTwoFilledModesRemainTheLimit()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.043"/>
+  <testcase name="thirtyTwoFilledModesRemainTheLimit()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.086"/>
   <testcase name="fillingPendingModeAllowsExactlyOneNewModeAndPreservesSavedData()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.001"/>
   <testcase name="repeatedAddRequestsNeverCreateAdditionalEmptyModes()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.001"/>
   <testcase name="switchingBackToFilledModeCannotBypassAnEmptyMode()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.001"/>
   <testcase name="initialEmptyModeCannotBeSkipped()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.0"/>
   <testcase name="quickCycleSkipsEmptyModesAndWrapsWithoutChangingTheirIndices()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.0"/>
-  <testcase name="legacyGapsAreNotDeletedOrRenumbered()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.0"/>
-  <testcase name="allEmptyQuickCycleKeepsSelectionAndSettingsCanStillSelectEmpty()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.0"/>
+  <testcase name="legacyGapsAreNotDeletedOrRenumbered()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.001"/>
+  <testcase name="allEmptyQuickCycleKeepsSelectionAndSettingsCanStillSelectEmpty()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.001"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

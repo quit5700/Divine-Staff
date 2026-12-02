@@ -1,0 +1,18 @@
+[
+  {
+    "minecraft": "1.21.4",
+    "instance": "1.21.4-Fabric",
+    "target": "G:\\game\\mcfabric\\.minecraft\\versions\\1.21.4-Fabric\\mods\\divine-staff-1.0.10-test1-mc1.21.4-fabric.jar",
+    "version": "1.0.10-test1",
+    "sha256": "c9702a0816ab105e5f7319b6f7bc189cc13694156a935b871550044878b541d1",
+    "backups": [
+      {
+        "original": "G:\\game\\mcfabric\\.minecraft\\versions\\1.21.4-Fabric\\mods\\divine-staff-1.0.9-mc1.21.4-fabric.jar",
+        "backup": "H:\\CodexWork\\神箭法杖\\测试交付\\1.0.10-test1\\mc1.21.4\\安装前备份\\1.21.4-Fabric\\divine-staff-1.0.9-mc1.21.4-fabric.jar",
+        "sha256": "6e67825e821120e733d1fb2ae2ebb954cff7036b3f37e47a6a6dcaf5e4296875"
+      }
+    ],
+    "unrelated_mod_files_unchanged": 6,
+    "source_jar_not_installed": true
+  }
+]

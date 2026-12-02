@@ -12,9 +12,10 @@ public final class DivineStaffHelp {
             "divine_staff:veil_chestplate","help.divine_staff.armor.title",List.of(
                 List.of("help.divine_staff.armor.craft","help.divine_staff.armor.stats","help.divine_staff.armor.enchant"),
                 List.of("help.divine_staff.armor.wear","help.divine_staff.armor.remove","help.divine_staff.armor.damage")));
-        boolean yarn=QuickBuildHelpCompat.register("divine_staff",120,"red_yarn",
-            "divine_staff:red_yarn","help.divine_staff.yarn.title",List.of(
-                List.of("help.divine_staff.yarn.craft","help.divine_staff.yarn.start","help.divine_staff.yarn.record"),
+        boolean yarn=true;
+        for(var color:YarnColor.values())yarn &= QuickBuildHelpCompat.register("divine_staff",120+color.ordinal(),color.itemId(),
+            "divine_staff:"+color.itemId(),"help.divine_staff.yarn."+color.name+".title",List.of(
+                List.of("help.divine_staff.yarn."+color.name+".craft","help.divine_staff.yarn.start","help.divine_staff.yarn.record"),
                 List.of("help.divine_staff.yarn.stop","help.divine_staff.yarn.recover","help.divine_staff.yarn.visibility")));
         return staff && armor && yarn;
     }

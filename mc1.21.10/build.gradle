@@ -53,7 +53,7 @@ tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
 }
 
-def asciiTestRoot = file("H:/CodexWork/staff-test-staging/1.21.10-1.0.9")
+def asciiTestRoot = file("H:/CodexWork/staff-test-staging/1.21.10-1.0.10")
 tasks.register('syncAsciiTestOutputs', Sync) {
     dependsOn tasks.named('testClasses')
     into asciiTestRoot

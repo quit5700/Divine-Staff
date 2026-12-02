@@ -67,14 +67,14 @@ public class BatchGameTests implements FabricGameTest {
  @GameTest(template=FabricGameTest.EMPTY_STRUCTURE) public void optionalPages(GameTestHelper h){
   boolean loaded=net.fabricmc.loader.api.FabricLoader.getInstance().isModLoaded("quick_build");
   check(DivineStaffHelp.register()==loaded,"help optional presence");
-  check(QuickBuildPageCompat.register("divine_staff",100,"tools",List.of("divine_staff:divine_staff","divine_staff:veil_chestplate","divine_staff:red_yarn"))==loaded,"items optional presence");
+  check(QuickBuildPageCompat.register("divine_staff",100,"tools",List.of("divine_staff:divine_staff","divine_staff:veil_chestplate","divine_staff:red_yarn","divine_staff:orange_yarn","divine_staff:white_yarn","divine_staff:yellow_yarn","divine_staff:green_yarn","divine_staff:blue_yarn","divine_staff:cyan_yarn"))==loaded,"items optional presence");
   if(loaded)try{
    var api=Class.forName("cn.quit5700.quickbuild.api.Q5HelpPage");var entries=(List<?>)api.getMethod("entries").invoke(null);int count=0;
    for(var e:entries)if(e.getClass().getMethod("modId").invoke(e).equals("divine_staff")){count++;check(((List<?>)e.getClass().getMethod("pages").invoke(e)).size()==2,"two help pages");}
-   check(count==3,"all three items have help");
+   check(count==9,"all three items have help");
    var itemApi=Class.forName("cn.quit5700.quickbuild.api.Q5ItemPage");List<Item> items=new ArrayList<>();
    itemApi.getMethod("appendTo",List.class,java.util.function.Consumer.class).invoke(null,List.of(),(java.util.function.Consumer<Item>)items::add);
-   var ours=items.stream().filter(i->i==DivineStaffMod.DIVINE_STAFF||i==VeilArmor.CHESTPLATE||i==RedYarn.ITEM).toList();check(ours.equals(List.of(DivineStaffMod.DIVINE_STAFF,VeilArmor.CHESTPLATE,RedYarn.ITEM)),"real item order and no duplicates");
+   var ours=items.stream().filter(i->i==DivineStaffMod.DIVINE_STAFF||i==VeilArmor.CHESTPLATE||RedYarn.ITEMS.contains(i)).toList();check(ours.equals(java.util.stream.Stream.concat(java.util.stream.Stream.of(DivineStaffMod.DIVINE_STAFF,VeilArmor.CHESTPLATE),RedYarn.ITEMS.stream()).toList()),"real item order and no duplicates");
   }catch(ReflectiveOperationException e){throw new IllegalStateException(e);}
   h.succeed();
  }

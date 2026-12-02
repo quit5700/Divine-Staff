@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="cn.quit5700.divinestaff.QuickBuildHelpCompatTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-15T09:27:34.201Z" hostname="QUIT5700" time="0.017">
+<testsuite name="cn.quit5700.divinestaff.QuickBuildHelpCompatTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-15T16:39:18.630Z" hostname="QUIT5700" time="0.023">
   <properties/>
   <testcase name="absentDoesNotLoadClass()" classname="cn.quit5700.divinestaff.QuickBuildHelpCompatTest" time="0.001"/>
-  <testcase name="missingSignature()" classname="cn.quit5700.divinestaff.QuickBuildHelpCompatTest" time="0.001"/>
+  <testcase name="missingSignature()" classname="cn.quit5700.divinestaff.QuickBuildHelpCompatTest" time="0.0"/>
   <testcase name="correctRegistration()" classname="cn.quit5700.divinestaff.QuickBuildHelpCompatTest" time="0.003"/>
-  <testcase name="helpKeysAreResolvedInEveryLanguage()" classname="cn.quit5700.divinestaff.QuickBuildHelpCompatTest" time="0.006"/>
-  <testcase name="futureVersion()" classname="cn.quit5700.divinestaff.QuickBuildHelpCompatTest" time="0.001"/>
+  <testcase name="helpKeysAreResolvedInEveryLanguage()" classname="cn.quit5700.divinestaff.QuickBuildHelpCompatTest" time="0.009"/>
+  <testcase name="futureVersion()" classname="cn.quit5700.divinestaff.QuickBuildHelpCompatTest" time="0.002"/>
   <testcase name="errorsRetainTheirCause()" classname="cn.quit5700.divinestaff.QuickBuildHelpCompatTest" time="0.003"/>
-  <testcase name="oldVersionWithoutHelp()" classname="cn.quit5700.divinestaff.QuickBuildHelpCompatTest" time="0.0"/>
+  <testcase name="oldVersionWithoutHelp()" classname="cn.quit5700.divinestaff.QuickBuildHelpCompatTest" time="0.001"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

@@ -19,7 +19,7 @@ public class VeilGameTests {
     @GameTest public void optionalQuickBuildPage(GameTestHelper h) {
         boolean loaded=net.fabricmc.loader.api.FabricLoader.getInstance().isModLoaded("quick_build");
         boolean integrated=QuickBuildPageCompat.register("divine_staff",100,"tools",java.util.List.of(
-            "divine_staff:divine_staff","divine_staff:veil_chestplate","divine_staff:red_yarn"));
+            "divine_staff:divine_staff","divine_staff:veil_chestplate","divine_staff:red_yarn","divine_staff:orange_yarn","divine_staff:white_yarn","divine_staff:yellow_yarn","divine_staff:green_yarn","divine_staff:blue_yarn","divine_staff:cyan_yarn"));
         h.assertValueEqual(integrated,loaded,"optional integration presence");
         if (loaded) {
             try {
@@ -27,7 +27,7 @@ public class VeilGameTests {
                 java.util.List<Item> listed=new java.util.ArrayList<>();
                 api.getMethod("appendTo",java.util.List.class,java.util.function.Consumer.class)
                     .invoke(null,java.util.List.of(),(java.util.function.Consumer<Item>)listed::add);
-                h.assertValueEqual(listed,java.util.List.of(DivineStaffMod.DIVINE_STAFF,VeilArmor.CHESTPLATE,RedYarn.ITEM),"real page contents and order");
+                h.assertValueEqual(listed,java.util.stream.Stream.concat(java.util.stream.Stream.of(DivineStaffMod.DIVINE_STAFF,VeilArmor.CHESTPLATE),RedYarn.ITEMS.stream()).toList(),"real page contents and order");
                 java.util.List<Item> duplicate=new java.util.ArrayList<>();
                 api.getMethod("appendTo",java.util.List.class,java.util.function.Consumer.class)
                     .invoke(null,java.util.List.of(DivineStaffMod.DIVINE_STAFF),(java.util.function.Consumer<Item>)duplicate::add);
@@ -45,10 +45,10 @@ public class VeilGameTests {
                 var all=(java.util.List<?>)api.getMethod("entries").invoke(null);
                 var ours=new java.util.ArrayList<Object>();
                 for(Object e:all) if(e.getClass().getMethod("modId").invoke(e).equals("divine_staff")) ours.add(e);
-                h.assertValueEqual(ours.size(),3,"both created items have help");
+                h.assertValueEqual(ours.size(),9,"both created items have help");
                 for(int i=0;i<ours.size();i++) {
                     Object e=ours.get(i);Class<?> c=e.getClass();
-                    String entry=i==0?"divine_staff":i==1?"veil_chestplate":"red_yarn";
+                    String entry=i==0?"divine_staff":i==1?"veil_chestplate":YarnColor.at(i-2).itemId();
                     h.assertValueEqual(c.getMethod("entryId").invoke(e),entry,"entry order");
                     h.assertValueEqual(c.getMethod("iconItemId").invoke(e),"divine_staff:"+entry,"correct icon");
                     h.assertValueEqual(((java.util.List<?>)c.getMethod("pages").invoke(e)).size(),2,"two help pages");

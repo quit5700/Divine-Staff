@@ -1,0 +1,10 @@
+{
+  "version": "mc1.20.4-1.0.10-test1",
+  "unchanged_staff_and_armor_source": true,
+  "unchanged_old_screens_and_textures": true,
+  "legacy_route_format_unchanged": true,
+  "six_new_colors_exact_original_alpha": true,
+  "languages": 8,
+  "translation_keys": 72,
+  "placeholders_identical": true
+}

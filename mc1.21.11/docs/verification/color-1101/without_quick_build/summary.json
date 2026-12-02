@@ -1,0 +1,14 @@
+{
+  "minecraft": "1.21.11",
+  "phase": "without_quick_build",
+  "unit_tests": 50,
+  "game_tests": 15,
+  "yarn_cases": [
+    "divine_staff_tests:yarn_game_tests_colors_are_independent_and_confirmation_cannot_cross_colors",
+    "divine_staff_tests:yarn_game_tests_no_durability_and_attack_suppression",
+    "divine_staff_tests:yarn_game_tests_ground_jump_air_and_fluid_projection",
+    "divine_staff_tests:yarn_game_tests_recipe_works_in_each_column"
+  ],
+  "failures": 0,
+  "skipped": 0
+}

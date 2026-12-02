@@ -10,9 +10,9 @@ Fabric Loom: 1.17.21
 > Task :jar
 > Task :sourcesJar
 > Task :assemble
-> Task :compileTestJava
+> Task :compileTestJava FROM-CACHE
 > Task :processTestResources NO-SOURCE
-> Task :testClasses
+> Task :testClasses UP-TO-DATE
 > Task :syncAsciiTestOutputs
 
 > Task :test
@@ -28,7 +28,7 @@ WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 > Task :build
 > Task :copyDistribution
 
-[Incubating] Problems report is available at: file:///H:/CodexWork/%E7%A5%9E%E7%AE%AD%E6%B3%95%E6%9D%96/mc26.3-1.0.9-test2/build/reports/problems/problems-report.html
+[Incubating] Problems report is available at: file:///H:/CodexWork/%E7%A5%9E%E7%AE%AD%E6%B3%95%E6%9D%96/mc26.3-1.0.9/build/reports/problems/problems-report.html
 
 Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
 
@@ -36,5 +36,5 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.6.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 14s
-9 actionable tasks: 7 executed, 2 up-to-date
+BUILD SUCCESSFUL in 1m 26s
+9 actionable tasks: 6 executed, 1 from cache, 2 up-to-date

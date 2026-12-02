@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="cn.quit5700.divinestaff.YarnRouteTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-14T15:15:10" hostname="QUIT5700" time="0.122">
+<testsuite name="cn.quit5700.divinestaff.YarnRouteTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-15T16:48:46" hostname="QUIT5700" time="0.174">
   <properties/>
-  <testcase name="jumpingOnSameSurfaceDoesNotDuplicateAndTowerIsDashed()" classname="cn.quit5700.divinestaff.YarnRouteTest" time="0.017"/>
-  <testcase name="dimensionChangeTeleportAndRespawnNeverConnect()" classname="cn.quit5700.divinestaff.YarnRouteTest" time="0.003"/>
-  <testcase name="unicodeSaveRoundTripAndInterruptedTemporaryFile()" classname="cn.quit5700.divinestaff.YarnRouteTest" time="0.015"/>
-  <testcase name="leftClickStateMachineAndRecoveryToken()" classname="cn.quit5700.divinestaff.YarnRouteTest" time="0.003"/>
+  <testcase name="jumpingOnSameSurfaceDoesNotDuplicateAndTowerIsDashed()" classname="cn.quit5700.divinestaff.YarnRouteTest" time="0.029"/>
+  <testcase name="dimensionChangeTeleportAndRespawnNeverConnect()" classname="cn.quit5700.divinestaff.YarnRouteTest" time="0.002"/>
+  <testcase name="unicodeSaveRoundTripAndInterruptedTemporaryFile()" classname="cn.quit5700.divinestaff.YarnRouteTest" time="0.056"/>
+  <testcase name="leftClickStateMachineAndRecoveryToken()" classname="cn.quit5700.divinestaff.YarnRouteTest" time="0.002"/>
   <testcase name="invalidCoordinatesRejected()" classname="cn.quit5700.divinestaff.YarnRouteTest" time="0.003"/>
   <testcase name="malformedAndUnknownFormatsFailWithoutChangingFile()" classname="cn.quit5700.divinestaff.YarnRouteTest" time="0.006"/>
-  <testcase name="repeatedRouteIsMergedInBothDirectionsAndAirCanUpgrade()" classname="cn.quit5700.divinestaff.YarnRouteTest" time="0.003"/>
-  <testcase name="noUnboundedGrowthAndExistingRouteSurvivesLimit()" classname="cn.quit5700.divinestaff.YarnRouteTest" time="0.068"/>
+  <testcase name="repeatedRouteIsMergedInBothDirectionsAndAirCanUpgrade()" classname="cn.quit5700.divinestaff.YarnRouteTest" time="0.002"/>
+  <testcase name="noUnboundedGrowthAndExistingRouteSurvivesLimit()" classname="cn.quit5700.divinestaff.YarnRouteTest" time="0.069"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

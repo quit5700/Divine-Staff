@@ -1,0 +1,2 @@
+Exception in thread "main" java.lang.AssertionError: Color 4 starved at tick 3
+	at cn.quit5700.divinestaff.QueueProbe.main(QueueProbe.java:1)

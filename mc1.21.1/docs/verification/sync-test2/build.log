@@ -6,21 +6,24 @@ Fabric Loom: 1.7.4
 > Task :compileJava UP-TO-DATE
 > Task :processResources UP-TO-DATE
 > Task :classes UP-TO-DATE
-> Task :jar UP-TO-DATE
-> Task :processIncludeJars UP-TO-DATE
+> Task :jar
+> Task :processIncludeJars
 > Task :sourcesJar
 > Task :remapJar
 > Task :compileTestJava
 > Task :processTestResources NO-SOURCE
 > Task :testClasses
-> Task :syncAsciiTestOutputs UP-TO-DATE
-> Task :test UP-TO-DATE
-> Task :validateAccessWidener NO-SOURCE
-> Task :check UP-TO-DATE
 > Task :remapSourcesJar
+> Task :syncAsciiTestOutputs
 > Task :assemble
+
+> Task :test
+Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Djava.io.tmpdir=H:/CodexWork/staff-tmp
+
+> Task :validateAccessWidener NO-SOURCE
+> Task :check
 > Task :build
 > Task :copyDistribution
 
-BUILD SUCCESSFUL in 7s
-11 actionable tasks: 5 executed, 6 up-to-date
+BUILD SUCCESSFUL in 41s
+11 actionable tasks: 9 executed, 2 up-to-date

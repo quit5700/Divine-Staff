@@ -5,13 +5,46 @@
     "absent": 13,
     "present": 13
   },
-  "visual_acceptance": "本次界面绘制更新待用户复测",
+  "visual_acceptance": "用户已明确确认当前版本为正式版；自动验证通过",
   "environment": [
     {
       "profile": "G:\\game\\mcfabric\\.minecraft\\versions\\1.21.4-Fabric\\1.21.4-Fabric.json",
       "mods_directory": "G:\\game\\mcfabric\\.minecraft\\versions\\1.21.4-Fabric\\mods",
       "loader": "net.fabricmc:fabric-loader:0.19.3",
       "mods": {
+        "divine_staff": {
+          "path": "G:\\game\\mcfabric\\.minecraft\\versions\\1.21.4-Fabric\\mods\\divine-staff-1.0.9-test2-mc1.21.4-fabric.jar",
+          "version": "1.0.9-test2",
+          "depends": {
+            "fabricloader": ">=0.19.3",
+            "minecraft": "~1.21.4",
+            "java": ">=21",
+            "fabric-api": ">=0.119.4+1.21.4"
+          }
+        },
+        "fabric-api": {
+          "version": "0.119.4+1.21.4",
+          "path": "G:\\game\\mcfabric\\.minecraft\\versions\\1.21.4-Fabric\\mods\\fabric-api-0.119.4+1.21.4.jar",
+          "depends": {
+            "fabricloader": ">=0.16.9",
+            "java": ">=21",
+            "minecraft": ">=1.21.4- <1.21.5-"
+          }
+        },
+        "quick_build": {
+          "path": "H:\\CodexWork\\神箭法杖\\20261116_release_109\\test-fixtures\\1.21.4\\quick-build-1.1.9-test22-mc1.21.4-fabric.jar",
+          "version": "1.1.9-test22",
+          "depends": {
+            "fabricloader": ">=0.16.14",
+            "minecraft": "~1.21.4",
+            "java": ">=21",
+            "fabric-api": ">=0.119.4+1.21.4"
+          },
+          "game_path": "G:\\game\\mcfabric\\.minecraft\\versions\\1.21.4-Fabric\\mods\\quick-build-1.1.9-test22-mc1.21.4-fabric.jar",
+          "sha256": "d56dcae45c96e3953248e8ecd4ff7c3d3d59582583be902d5ca5a327ca4c029b"
+        }
+      },
+      "actual_mods_at_install_preflight": {
         "divine_staff": {
           "version": "1.0.9-test2",
           "path": "G:\\game\\mcfabric\\.minecraft\\versions\\1.21.4-Fabric\\mods\\divine-staff-1.0.9-test2-mc1.21.4-fabric.jar",
@@ -32,8 +65,8 @@
           }
         },
         "quick_build": {
-          "version": "1.1.9-test22",
-          "path": "G:\\game\\mcfabric\\.minecraft\\versions\\1.21.4-Fabric\\mods\\quick-build-1.1.9-test22-mc1.21.4-fabric.jar",
+          "version": "1.1.9",
+          "path": "G:\\game\\mcfabric\\.minecraft\\versions\\1.21.4-Fabric\\mods\\quick-build-1.1.9-mc1.21.4-fabric.jar",
           "depends": {
             "fabricloader": ">=0.16.14",
             "minecraft": "~1.21.4",

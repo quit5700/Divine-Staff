@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cn.quit5700.divinestaff.YarnRouteTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-02T16:38:50.861Z" hostname="QUIT5700" time="0.132">
+  <properties/>
+  <testcase name="jumpingOnSameSurfaceDoesNotDuplicateAndTowerIsDashed()" classname="cn.quit5700.divinestaff.YarnRouteTest" time="0.019"/>
+  <testcase name="dimensionChangeTeleportAndRespawnNeverConnect()" classname="cn.quit5700.divinestaff.YarnRouteTest" time="0.003"/>
+  <testcase name="unicodeSaveRoundTripAndInterruptedTemporaryFile()" classname="cn.quit5700.divinestaff.YarnRouteTest" time="0.041"/>
+  <testcase name="leftClickStateMachineAndRecoveryToken()" classname="cn.quit5700.divinestaff.YarnRouteTest" time="0.001"/>
+  <testcase name="invalidCoordinatesRejected()" classname="cn.quit5700.divinestaff.YarnRouteTest" time="0.002"/>
+  <testcase name="malformedAndUnknownFormatsFailWithoutChangingFile()" classname="cn.quit5700.divinestaff.YarnRouteTest" time="0.004"/>
+  <testcase name="repeatedRouteIsMergedInBothDirectionsAndAirCanUpgrade()" classname="cn.quit5700.divinestaff.YarnRouteTest" time="0.002"/>
+  <testcase name="noUnboundedGrowthAndExistingRouteSurvivesLimit()" classname="cn.quit5700.divinestaff.YarnRouteTest" time="0.057"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

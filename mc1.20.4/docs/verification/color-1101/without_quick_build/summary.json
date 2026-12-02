@@ -1,0 +1,15 @@
+{
+  "minecraft": "1.20.4",
+  "phase": "without_quick_build",
+  "unit_tests": 53,
+  "game_tests": 15,
+  "yarn_cases": [
+    "yarngametests.colorsareindependentandconfirmationcannotcrosscolors",
+    "yarngametests.groundjumpairandfluidprojection",
+    "yarngametests.nodurabilityandattacksuppression",
+    "yarngametests.publicroutepacketkeepsownercolorandgeometry",
+    "yarngametests.recipeworksineachcolumn"
+  ],
+  "failures": 0,
+  "skipped": 0
+}

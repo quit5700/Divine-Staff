@@ -9,12 +9,11 @@ import net.minecraft.gizmos.Gizmos;
 import net.minecraft.world.phys.*;
 
 public final class RedYarnClient {
-    private record Section(String dimension,int x,int y,int z){}
-    private static final Map<Section,Map<YarnRoute.Edge,YarnRoute.Edge>> sections=new HashMap<>();
+    private static final YarnView view=new YarnView();
     private static boolean attack,use;
     private RedYarnClient(){}
     public static void initialize(){
-        ClientPlayConnectionEvents.DISCONNECT.register((h,c)->{sections.clear();attack=false;use=false;});
+        ClientPlayConnectionEvents.DISCONNECT.register((h,c)->{view.clear();attack=false;use=false;});
         ClientPlayNetworking.registerGlobalReceiver(YarnNetworking.Sync.ID,
                 (packet, context) -> context.client().execute(() -> apply(context.client(), packet)));
         ClientTickEvents.END_CLIENT_TICK.register(c->{
@@ -30,49 +29,48 @@ public final class RedYarnClient {
             Minecraft c = Minecraft.getInstance();
             if (c.player == null) return;
             try (var collection = c.levelExtractor.collectPerFrameMainThreadGizmos()) {
-                render(c, context.camera().position(), context.camera().getCullFrustum(), (a,b) -> Gizmos.line(a,b,0xFFFF2020,3f));
+                render(c, context.camera().position(), context.camera().getCullFrustum(), (a,b,color) -> Gizmos.line(a,b,color,3f));
             }
         });
     }
 
-    static void sendAction(int action, long token) {
+    static void sendAction(int action,long token){
+        var p=Minecraft.getInstance().player;if(p!=null)sendAction(action,token,RedYarn.heldColor(p));
+    }
+    static void sendAction(int action, long token,int color) {
         if (ClientPlayNetworking.canSend(YarnNetworking.Action.ID))
-            ClientPlayNetworking.send(new YarnNetworking.Action(action, token));
+            ClientPlayNetworking.send(new YarnNetworking.Action(action, token,color));
     }
 
     private static void apply(Minecraft c, YarnNetworking.Sync packet) {
-        if (packet.reset()) sections.clear();
-        for (var edge : packet.edges()) {
-            var key = new Section(edge.a().dimension(), floor(edge.a().x()), floor(edge.a().y()), floor(edge.a().z()));
-            var section = sections.computeIfAbsent(key, ignored -> new HashMap<>());
-            section.remove(new YarnRoute.Edge(edge.a(), edge.b(), !edge.dashed()));
-            section.put(edge, edge);
-        }
-        if (packet.open()) c.setScreenAndShow(new YarnRecoverScreen(packet.token()));
+        view.apply(packet.owner(),packet.color(),packet.reset(),packet.edges());
+        if (packet.open()) c.setScreenAndShow(new YarnRecoverScreen(packet.token(),packet.color()));
     }
 
+    @FunctionalInterface private interface LineDrawer { void accept(Vec3 a,Vec3 b,int color); }
     private static void render(Minecraft c, Vec3 pos, net.minecraft.client.renderer.culling.Frustum frustum,
-                               java.util.function.BiConsumer<Vec3,Vec3> draw) {
-        if (c.player == null || c.level == null || pos == null || frustum == null || sections.isEmpty()) return;
+                               LineDrawer draw) {
+        if (c.player == null || c.level == null || pos == null || frustum == null || view.sections().isEmpty()) return;
         String dim = c.level.dimension().identifier().toString();
         int range = c.options.getEffectiveRenderDistance() * 16 + 16;
-        for (var entry : sections.entrySet()) {
+        for (var entry : view.sections().entrySet()) {
             var section = entry.getKey();
-            if (!section.dimension.equals(dim)) continue;
-            double x = section.x * 16.0, y = section.y * 16.0, z = section.z * 16.0;
+            if (!section.dimension().equals(dim)) continue;
+            double x = section.x() * 16.0, y = section.y() * 16.0, z = section.z() * 16.0;
             if (Math.abs(x + 8 - pos.x) > range || Math.abs(z + 8 - pos.z) > range) continue;
             if (!frustum.isVisible(new AABB(x-8,y-8,z-8,x+24,y+24,z+24))) continue;
             for (var edge : entry.getValue().values()) {
+                if(!view.visible(edge,c.level.getGameTime()))continue;
                 Vec3 a = new Vec3(edge.a().x(), edge.a().y() + .035, edge.a().z());
                 Vec3 b = new Vec3(edge.b().x(), edge.b().y() + .035, edge.b().z());
                 if (!frustum.isVisible(new AABB(a,b).inflate(.08))) continue;
                 if (!edge.dashed()) {
-                    draw.accept(a,b);
+                    draw.accept(a,b,YarnColor.at(edge.color()).argb);
                     continue;
                 }
                 int count = Math.max(1, (int) Math.ceil(a.distanceTo(b) / .4));
                 for (int i = 0; i < count; i++)
-                    draw.accept(a.lerp(b, i / (double) count), a.lerp(b, (i + .55) / count));
+                    draw.accept(a.lerp(b, i / (double) count), a.lerp(b, (i + .55) / count),YarnColor.at(edge.color()).argb);
             }
         }
     }

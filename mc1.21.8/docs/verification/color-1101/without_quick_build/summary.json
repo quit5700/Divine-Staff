@@ -1,0 +1,15 @@
+{
+  "minecraft": "1.21.8",
+  "phase": "without_quick_build",
+  "unit_tests": 51,
+  "game_tests": 16,
+  "yarn_cases": [
+    "divine_staff_tests:yarn_game_tests_public_route_packet_keeps_owner_color_and_geometry",
+    "divine_staff_tests:yarn_game_tests_recipe_works_in_each_column",
+    "divine_staff_tests:yarn_game_tests_colors_are_independent_and_confirmation_cannot_cross_colors",
+    "divine_staff_tests:yarn_game_tests_no_durability_and_attack_suppression",
+    "divine_staff_tests:yarn_game_tests_ground_jump_air_and_fluid_projection"
+  ],
+  "failures": 0,
+  "skipped": 0
+}

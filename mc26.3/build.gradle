@@ -35,7 +35,7 @@ dependencies {
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }
 
-def asciiTestRoot = file("H:/CodexWork/staff-test-staging/26.3-1.0.9")
+def asciiTestRoot = file("H:/CodexWork/staff-test-staging/26.3-1.0.10")
 def mappedMinecraftJar = file("${gradle.gradleUserHomeDir}/caches/fabric-loom/minecraftMaven/net/minecraft/minecraft-merged-deobf/${project.minecraft_version}/minecraft-merged-deobf-${project.minecraft_version}.jar")
 tasks.register('syncAsciiTestOutputs', Sync) {
     dependsOn tasks.named('testClasses')

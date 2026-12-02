@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cn.quit5700.divinestaff.ModeRulesRegressionTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-22T15:36:53" hostname="QUIT5700" time="0.065">
+  <properties/>
+  <testcase name="filledModeIsPermanent()" classname="cn.quit5700.divinestaff.ModeRulesRegressionTest" time="0.015"/>
+  <testcase name="templateIsAnIndependentOneItemCopy()" classname="cn.quit5700.divinestaff.ModeRulesRegressionTest" time="0.001"/>
+  <testcase name="laterEmptyModeAlsoBlocksAdding()" classname="cn.quit5700.divinestaff.ModeRulesRegressionTest" time="0.0"/>
+  <testcase name="noEmptyModeCanBeSkippedWhenAdding()" classname="cn.quit5700.divinestaff.ModeRulesRegressionTest" time="0.0"/>
+  <testcase name="cyclingSkipsEmptyAndWraps()" classname="cn.quit5700.divinestaff.ModeRulesRegressionTest" time="0.0"/>
+  <testcase name="copiedStaffPreservesModesAndSelection()" classname="cn.quit5700.divinestaff.ModeRulesRegressionTest" time="0.045"/>
+  <testcase name="settingsCanStillSelectEmptyMode()" classname="cn.quit5700.divinestaff.ModeRulesRegressionTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

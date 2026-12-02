@@ -1,0 +1,10 @@
+{
+  "minecraft": "26.1.2",
+  "version": "1.0.10",
+  "user_confirmed": "2026-12-03",
+  "unit_tests": 51,
+  "failures": 0,
+  "production_sources_identical_to_accepted_test": true,
+  "production_classes_assets_recipes_and_mappings_identical": 151,
+  "runtime_sha256": "9648dc64301d2c9bce2a31e952f0adce52ef87e36c9a918301edf9df0bf71b22"
+}

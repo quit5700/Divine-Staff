@@ -1,0 +1,12 @@
+[
+  {
+    "forced_utf8": false,
+    "stdout_utf8": false,
+    "exit_code": 0
+  },
+  {
+    "forced_utf8": true,
+    "stdout_utf8": true,
+    "exit_code": 0
+  }
+]

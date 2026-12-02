@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cn.quit5700.divinestaff.YarnSyncQueueTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-22T15:23:46" hostname="QUIT5700" time="0.019">
+  <properties/>
+  <testcase name="fullPacketsAreNotOverfilledAndOpenWindowsStayFirst()" classname="cn.quit5700.divinestaff.YarnSyncQueueTest" time="0.002"/>
+  <testcase name="continuousUpdatesDoNotStarveLaterColors()" classname="cn.quit5700.divinestaff.YarnSyncQueueTest" time="0.008"/>
+  <testcase name="sevenSimultaneousColorsStayWithinTheSendBudget()" classname="cn.quit5700.divinestaff.YarnSyncQueueTest" time="0.006"/>
+  <testcase name="recoveryInvalidatesOnlyItsOwnPendingPackets()" classname="cn.quit5700.divinestaff.YarnSyncQueueTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

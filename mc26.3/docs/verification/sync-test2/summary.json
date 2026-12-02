@@ -5,7 +5,7 @@
     "absent": 16,
     "present": 16
   },
-  "visual_acceptance": "本次界面绘制更新待用户复测",
+  "visual_acceptance": "用户已明确确认当前版本为正式版；自动验证通过",
   "environment": [
     {
       "profile": "G:\\game\\mcfabric\\.minecraft\\versions\\26.3-Fabric\\26.3-Fabric.json",
@@ -13,8 +13,8 @@
       "loader": "net.fabricmc:fabric-loader:0.19.5",
       "mods": {
         "divine_staff": {
-          "version": "1.0.9-test1",
-          "path": "G:\\game\\mcfabric\\.minecraft\\versions\\26.3-Fabric\\mods\\divine-staff-1.0.9-test1-mc26.3-fabric.jar",
+          "path": "G:\\game\\mcfabric\\.minecraft\\versions\\26.3-Fabric\\mods\\divine-staff-1.0.9-test2-mc26.3-fabric.jar",
+          "version": "1.0.9-test2",
           "depends": {
             "fabricloader": ">=0.19.5",
             "minecraft": "~26.3",
@@ -32,8 +32,41 @@
           }
         },
         "quick_build": {
+          "path": "H:\\CodexWork\\神箭法杖\\20261116_release_109\\test-fixtures\\26.3\\quick-build-1.1.9-test22-mc26.3-fabric.jar",
           "version": "1.1.9-test22",
-          "path": "G:\\game\\mcfabric\\.minecraft\\versions\\26.3-Fabric\\mods\\quick-build-1.1.9-test22-mc26.3-fabric.jar",
+          "depends": {
+            "fabricloader": ">=0.19.5",
+            "minecraft": "~26.3",
+            "java": ">=25",
+            "fabric-api": ">=0.163.0+26.3"
+          },
+          "game_path": "G:\\game\\mcfabric\\.minecraft\\versions\\26.3-Fabric\\mods\\quick-build-1.1.9-test22-mc26.3-fabric.jar",
+          "sha256": "3b5a30e38cab8196bede4e4e21650fe497dbf7c990da211a6dbb4b16e89a517e"
+        }
+      },
+      "actual_mods_at_install_preflight": {
+        "divine_staff": {
+          "version": "1.0.9-test2",
+          "path": "G:\\game\\mcfabric\\.minecraft\\versions\\26.3-Fabric\\mods\\divine-staff-1.0.9-test2-mc26.3-fabric.jar",
+          "depends": {
+            "fabricloader": ">=0.19.5",
+            "minecraft": "~26.3",
+            "java": ">=25",
+            "fabric-api": ">=0.163.0+26.3"
+          }
+        },
+        "fabric-api": {
+          "version": "0.163.0+26.3",
+          "path": "G:\\game\\mcfabric\\.minecraft\\versions\\26.3-Fabric\\mods\\fabric-api-0.163.0+26.3.jar",
+          "depends": {
+            "fabricloader": ">=0.19.3",
+            "java": ">=25",
+            "minecraft": "~26.3-"
+          }
+        },
+        "quick_build": {
+          "version": "1.1.9",
+          "path": "G:\\game\\mcfabric\\.minecraft\\versions\\26.3-Fabric\\mods\\quick-build-1.1.9-mc26.3-fabric.jar",
           "depends": {
             "fabricloader": ">=0.19.5",
             "minecraft": "~26.3",

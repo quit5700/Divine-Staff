@@ -1,0 +1,34 @@
+[
+  {
+    "minecraft": "1.20.1",
+    "instance": "1.20.1-Fabric-mtr",
+    "target": "G:\\game\\mcfabric\\.minecraft\\versions\\1.20.1-Fabric-mtr\\mods\\divine-staff-1.0.10-test1-mc1.20.1-fabric.jar",
+    "version": "1.0.10-test1",
+    "sha256": "444604db4862e3c3010ba7b6cc3513568420fac4a7f6fc0b0c60f3732d91ac5d",
+    "backups": [
+      {
+        "original": "G:\\game\\mcfabric\\.minecraft\\versions\\1.20.1-Fabric-mtr\\mods\\divine-staff-1.0.9-mc1.20.1-fabric.jar",
+        "backup": "H:\\CodexWork\\神箭法杖\\测试交付\\1.0.10-test1\\mc1.20.1\\安装前备份\\1.20.1-Fabric-mtr\\divine-staff-1.0.9-mc1.20.1-fabric.jar",
+        "sha256": "3ec577878fde5dc5753a37d4369f48e59ad88936f38ed0cceb9aa7ce1b92c97d"
+      }
+    ],
+    "unrelated_mod_files_unchanged": 21,
+    "source_jar_not_installed": true
+  },
+  {
+    "minecraft": "1.20.1",
+    "instance": "1.20.1-Fabric",
+    "target": "G:\\game\\mcfabric\\.minecraft\\versions\\1.20.1-Fabric\\mods\\divine-staff-1.0.10-test1-mc1.20.1-fabric.jar",
+    "version": "1.0.10-test1",
+    "sha256": "444604db4862e3c3010ba7b6cc3513568420fac4a7f6fc0b0c60f3732d91ac5d",
+    "backups": [
+      {
+        "original": "G:\\game\\mcfabric\\.minecraft\\versions\\1.20.1-Fabric\\mods\\divine-staff-1.0.9-mc1.20.1-fabric.jar",
+        "backup": "H:\\CodexWork\\神箭法杖\\测试交付\\1.0.10-test1\\mc1.20.1\\安装前备份\\1.20.1-Fabric\\divine-staff-1.0.9-mc1.20.1-fabric.jar",
+        "sha256": "3ec577878fde5dc5753a37d4369f48e59ad88936f38ed0cceb9aa7ce1b92c97d"
+      }
+    ],
+    "unrelated_mod_files_unchanged": 18,
+    "source_jar_not_installed": true
+  }
+]

@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="cn.quit5700.divinestaff.ModeGapRegressionTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-15T09:23:32.312Z" hostname="QUIT5700" time="0.056">
+<testsuite name="cn.quit5700.divinestaff.ModeGapRegressionTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-15T16:17:40.775Z" hostname="QUIT5700" time="0.128">
   <properties/>
-  <testcase name="thirtyTwoFilledModesRemainTheLimit()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.047"/>
+  <testcase name="thirtyTwoFilledModesRemainTheLimit()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.115"/>
   <testcase name="fillingPendingModeAllowsExactlyOneNewModeAndPreservesSavedData()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.001"/>
   <testcase name="repeatedAddRequestsNeverCreateAdditionalEmptyModes()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.001"/>
   <testcase name="switchingBackToFilledModeCannotBypassAnEmptyMode()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.001"/>
   <testcase name="initialEmptyModeCannotBeSkipped()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.001"/>
-  <testcase name="quickCycleSkipsEmptyModesAndWrapsWithoutChangingTheirIndices()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.001"/>
-  <testcase name="legacyGapsAreNotDeletedOrRenumbered()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.002"/>
+  <testcase name="quickCycleSkipsEmptyModesAndWrapsWithoutChangingTheirIndices()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.002"/>
+  <testcase name="legacyGapsAreNotDeletedOrRenumbered()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.001"/>
   <testcase name="allEmptyQuickCycleKeepsSelectionAndSettingsCanStillSelectEmpty()" classname="cn.quit5700.divinestaff.ModeGapRegressionTest" time="0.001"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>

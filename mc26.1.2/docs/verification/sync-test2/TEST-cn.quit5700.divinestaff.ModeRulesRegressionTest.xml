@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="cn.quit5700.divinestaff.ModeRulesRegressionTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-15T09:21:47.406Z" hostname="QUIT5700" time="0.019">
+<testsuite name="cn.quit5700.divinestaff.ModeRulesRegressionTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-15T16:11:54.438Z" hostname="QUIT5700" time="0.064">
   <properties/>
-  <testcase name="filledModeIsPermanent()" classname="cn.quit5700.divinestaff.ModeRulesRegressionTest" time="0.011"/>
+  <testcase name="filledModeIsPermanent()" classname="cn.quit5700.divinestaff.ModeRulesRegressionTest" time="0.053"/>
   <testcase name="templateIsAnIndependentOneItemCopy()" classname="cn.quit5700.divinestaff.ModeRulesRegressionTest" time="0.001"/>
   <testcase name="laterEmptyModeAlsoBlocksAdding()" classname="cn.quit5700.divinestaff.ModeRulesRegressionTest" time="0.001"/>
   <testcase name="noEmptyModeCanBeSkippedWhenAdding()" classname="cn.quit5700.divinestaff.ModeRulesRegressionTest" time="0.001"/>
-  <testcase name="cyclingSkipsEmptyAndWraps()" classname="cn.quit5700.divinestaff.ModeRulesRegressionTest" time="0.002"/>
+  <testcase name="cyclingSkipsEmptyAndWraps()" classname="cn.quit5700.divinestaff.ModeRulesRegressionTest" time="0.003"/>
   <testcase name="copiedStaffPreservesModesAndSelection()" classname="cn.quit5700.divinestaff.ModeRulesRegressionTest" time="0.001"/>
   <testcase name="settingsCanStillSelectEmptyMode()" classname="cn.quit5700.divinestaff.ModeRulesRegressionTest" time="0.001"/>
   <system-out><![CDATA[]]></system-out>
