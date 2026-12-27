@@ -9,10 +9,12 @@
     "VeilWardenMixin",
     "VeilWitherMixin",
     "VeilDragonMixin",
-    "VeilLivingMixin"
+    "VeilLivingMixin",
+    "PetLocatorDeathMixin"
   ],
   "injectors": {
     "defaultRequire": 1
   },
-  "refmap": "divine_staff.refmap.json"
+  "refmap": "divine_staff.refmap.json",
+  "client": []
 }

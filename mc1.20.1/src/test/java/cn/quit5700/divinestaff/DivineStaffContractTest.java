@@ -52,7 +52,7 @@ final class DivineStaffContractTest {
             }
         }
         assertNotNull(baseline);
-        assertEquals(72, baseline.size());
+        assertEquals(107, baseline.size());
     }
 
     @Test void arrowsUseTheVanillaArrowItemFactoryWithTheStaffAsWeapon() throws Exception {

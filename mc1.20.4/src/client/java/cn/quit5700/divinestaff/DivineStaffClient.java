@@ -13,6 +13,7 @@ public final class DivineStaffClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         RedYarnClient.initialize();
+        LocatorListScreen.register();
         EntityRendererRegistry.register(DivineStaffEntities.STAFF_PROJECTILE, ThrownItemRenderer::new);
         ClientPlayNetworking.registerGlobalReceiver(DivineStaffNetworking.OPEN, (client, handler, buf, sender) -> {
             boolean main = buf.readBoolean(); int selected = buf.readVarInt(); int count = Math.max(1, Math.min(32, buf.readVarInt()));

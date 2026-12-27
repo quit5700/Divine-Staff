@@ -22,3 +22,5 @@
 - [BUG-RELEASE-REPORTS-109](BUG-RELEASE-REPORTS-109.md)：正式归档误用历史报告名称，使用本批次实际源码差异报告并前置检查交付输入。
 
 - [BUG-COLOR-1101](BUG-COLOR-1101.md)：七色公开路线、2秒轮换与构建/翻译契约防回归。
+
+- [BUG-STAFF-GLIDE-1103](BUG-STAFF-GLIDE-1103.md) 空中自动滑翔与助推。

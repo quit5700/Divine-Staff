@@ -13,6 +13,7 @@ public final class DivineStaffClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         RedYarnClient.initialize();
+        LocatorListScreen.register();
         EntityRendererRegistry.register(DivineStaffEntities.STAFF_PROJECTILE, ThrownItemRenderer::new);
         ClientPlayNetworking.registerGlobalReceiver(DivineStaffNetworking.OpenPayload.ID, (payload, context) ->
                 Minecraft.getInstance().execute(() -> Minecraft.getInstance().setScreenAndShow(new DivineStaffScreen(payload))));

@@ -21,14 +21,18 @@ public final class DivineStaffMod implements ModInitializer {
             DIVINE_STAFF_ID,
             new DivineStaffItem(new Item.Properties().stacksTo(1)));
 
+    private static final ResourceLocation PET_LOCATOR_ID = new ResourceLocation(MOD_ID, "pet_locator");
+    public static final Item PET_LOCATOR = Registry.register(BuiltInRegistries.ITEM, PET_LOCATOR_ID, new PetLocator(new Item.Properties().stacksTo(1)));
+
     @Override
     public void onInitialize() {
+        PetLocator.initialize();
         VeilArmor.initialize();
         RedYarn.initialize();
         DivineStaffHelp.register();
-        QuickBuildPageCompat.register(MOD_ID,100,"tools",java.util.List.of("divine_staff:divine_staff","divine_staff:veil_chestplate","divine_staff:red_yarn","divine_staff:orange_yarn","divine_staff:white_yarn","divine_staff:yellow_yarn","divine_staff:green_yarn","divine_staff:blue_yarn","divine_staff:cyan_yarn"));
+        QuickBuildPageCompat.register(MOD_ID,100,"tools",java.util.List.of("divine_staff:divine_staff","divine_staff:veil_chestplate","divine_staff:red_yarn","divine_staff:orange_yarn","divine_staff:white_yarn","divine_staff:yellow_yarn","divine_staff:green_yarn","divine_staff:blue_yarn","divine_staff:cyan_yarn","divine_staff:pet_locator"));
         ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.COMBAT)
-                .register(entries -> { entries.accept(DIVINE_STAFF); entries.accept(VeilArmor.CHESTPLATE); for(var yarn:RedYarn.ITEMS)entries.accept(yarn); });
+                .register(entries -> { entries.accept(DIVINE_STAFF); entries.accept(PET_LOCATOR); entries.accept(VeilArmor.CHESTPLATE); for(var yarn:RedYarn.ITEMS)entries.accept(yarn); });
         DivineStaffEntities.initialize();
         DivineStaffNetworking.registerServer();
         AttackBlockCallback.EVENT.register((player, level, hand, pos, direction) ->

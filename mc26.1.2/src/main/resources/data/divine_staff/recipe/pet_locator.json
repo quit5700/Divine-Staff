@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:compass",
+    "minecraft:lead",
+    "minecraft:amethyst_shard"
+  ],
+  "result": {
+    "id": "divine_staff:pet_locator",
+    "count": 1
+  }
+}

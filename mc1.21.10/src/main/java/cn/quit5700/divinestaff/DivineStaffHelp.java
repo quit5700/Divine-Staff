@@ -17,6 +17,10 @@ public final class DivineStaffHelp {
             "divine_staff:"+color.itemId(),"help.divine_staff.yarn."+color.name+".title",List.of(
                 List.of("help.divine_staff.yarn."+color.name+".craft","help.divine_staff.yarn.start","help.divine_staff.yarn.record"),
                 List.of("help.divine_staff.yarn.stop","help.divine_staff.yarn.recover","help.divine_staff.yarn.visibility")));
-        return staff && armor && yarn;
+        boolean locator=QuickBuildHelpCompat.register("divine_staff",130,"pet_locator",
+            "divine_staff:pet_locator","item.divine_staff.pet_locator",List.of(
+                List.of("locator.divine_staff.craft","locator.divine_staff.register"),
+                List.of("locator.divine_staff.help")));
+        return staff && armor && yarn && locator;
     }
 }

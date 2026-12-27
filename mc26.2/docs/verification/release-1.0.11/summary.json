@@ -1,0 +1,18 @@
+{
+  "minecraft": "26.2",
+  "version": "1.0.11",
+  "accepted_test": "1.0.11-test4",
+  "user_accepted": true,
+  "unit": 61,
+  "native": 18,
+  "production_members_equal": 141,
+  "icon_matches": true,
+  "sha256": "9d3fe15a47047da03a37ea1887757aeb1bd7de4d1a748255b06fa55a86fa1ab8",
+  "dependencies": {
+    "java_version": "25",
+    "loader_version": "0.19.3",
+    "fabric_version": "0.154.0+26.2",
+    "loom_version": "1.15.5",
+    "yarn_mappings": "游戏原有名称"
+  }
+}

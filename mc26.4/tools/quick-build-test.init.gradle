@@ -1,0 +1,3 @@
+gradle.projectsEvaluated {
+    rootProject.dependencies.add('testmodRuntimeOnly', rootProject.files('H:/CodexWork/staff-test-staging/26.4-1.0.10-test3/fixtures/quick-build.jar'))
+}

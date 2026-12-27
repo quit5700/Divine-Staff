@@ -57,14 +57,14 @@ public class BatchGameTests  {
  @GameTest public void optionalPages(GameTestHelper h){
   boolean loaded=net.fabricmc.loader.api.FabricLoader.getInstance().isModLoaded("quick_build");
   check(DivineStaffHelp.register()==loaded,"help optional presence");
-  check(QuickBuildPageCompat.register("divine_staff",100,"tools",List.of("divine_staff:divine_staff","divine_staff:veil_chestplate","divine_staff:red_yarn","divine_staff:orange_yarn","divine_staff:white_yarn","divine_staff:yellow_yarn","divine_staff:green_yarn","divine_staff:blue_yarn","divine_staff:cyan_yarn"))==loaded,"items optional presence");
+  check(QuickBuildPageCompat.register("divine_staff",100,"tools",List.of("divine_staff:divine_staff","divine_staff:veil_chestplate","divine_staff:red_yarn","divine_staff:orange_yarn","divine_staff:white_yarn","divine_staff:yellow_yarn","divine_staff:green_yarn","divine_staff:blue_yarn","divine_staff:cyan_yarn","divine_staff:pet_locator"))==loaded,"items optional presence");
   if(loaded)try{
    var api=Class.forName("cn.quit5700.quickbuild.api.Q5HelpPage");var entries=(List<?>)api.getMethod("entries").invoke(null);int count=0;
    for(var e:entries)if(e.getClass().getMethod("modId").invoke(e).equals("divine_staff")){count++;check(((List<?>)e.getClass().getMethod("pages").invoke(e)).size()==2,"two help pages");}
-   check(count==9,"all three items have help");
+   check(count==10,"all ten items have help");
    var itemApi=Class.forName("cn.quit5700.quickbuild.api.Q5ItemPage");List<Item> items=new ArrayList<>();
    itemApi.getMethod("appendTo",List.class,java.util.function.Consumer.class).invoke(null,List.of(),(java.util.function.Consumer<Item>)items::add);
-   var ours=items.stream().filter(i->i==DivineStaffMod.DIVINE_STAFF||i==VeilArmor.CHESTPLATE||RedYarn.ITEMS.contains(i)).toList();check(ours.equals(java.util.stream.Stream.concat(java.util.stream.Stream.of(DivineStaffMod.DIVINE_STAFF,VeilArmor.CHESTPLATE),RedYarn.ITEMS.stream()).toList()),"real item order and no duplicates");
+   var ours=items.stream().filter(i->i==DivineStaffMod.DIVINE_STAFF||i==VeilArmor.CHESTPLATE||RedYarn.ITEMS.contains(i)||i==DivineStaffMod.PET_LOCATOR).toList();check(ours.equals(java.util.stream.Stream.concat(java.util.stream.Stream.of(DivineStaffMod.DIVINE_STAFF,VeilArmor.CHESTPLATE),java.util.stream.Stream.concat(RedYarn.ITEMS.stream(),java.util.stream.Stream.of(DivineStaffMod.PET_LOCATOR))).toList()),"real item order and no duplicates");
   }catch(ReflectiveOperationException e){throw new IllegalStateException(e);}
   h.succeed();
  }
@@ -82,6 +82,39 @@ public class BatchGameTests  {
   int empty=0,full=0;for(int i=0;i<p.getInventory().getContainerSize();i++){var s=p.getInventory().getItem(i);if(s.is(Items.BUCKET))empty+=s.getCount();if(s.is(Items.WATER_BUCKET))full+=s.getCount();}
   check(empty==1&&full==0,"one water bucket consumed and one empty returned");h.succeed();
  }
+
+    @GameTest
+    public void staffFireworkStartsGlidingFromAirAndHover(GameTestHelper h) {
+        var p = survival(h);
+        p.setPos(h.absoluteVec(new net.minecraft.world.phys.Vec3(1.5, 12, 1.5)));
+        p.setOnGround(false);
+        p.setItemSlot(EquipmentSlot.CHEST, new ItemStack(Items.ELYTRA));
+        var rocketItem = new ItemStack(Items.FIREWORK_ROCKET);
+        var staff = new ItemStack(DivineStaffMod.DIVINE_STAFF);
+        h.assertTrue(DivineStaffData.lockTemplate(staff, 0, rocketItem), "template saved");
+        p.setItemSlot(EquipmentSlot.MAINHAND, staff);
+        p.getAbilities().mayfly = true;
+        p.getAbilities().flying = true;
+        var levitation = net.minecraft.world.effect.MobEffects.LEVITATION;
+        p.addEffect(new net.minecraft.world.effect.MobEffectInstance(levitation, 100));
+        DivineStaffFiring.fire(p, 1);
+        h.assertTrue(!p.isFallFlying() && p.getAbilities().flying && p.hasEffect(levitation),
+                "missing ammunition preserves flight state and effect");
+        p.getInventory().setItem(1, rocketItem.copy());
+        p.setDeltaMovement(net.minecraft.world.phys.Vec3.ZERO);
+        DivineStaffFiring.fire(p, 1);
+        h.assertTrue(p.isFallFlying(), "airborne shot starts gliding");
+        h.assertTrue(!p.getAbilities().flying && p.getAbilities().mayfly, "hover ends, flight permission remains");
+        h.assertTrue(!p.hasEffect(levitation), "levitation removed on successful boost");
+        h.assertTrue(p.getInventory().getItem(1).isEmpty(), "matching ammunition consumed");
+        var rockets = h.getLevel().getEntitiesOfClass(
+                net.minecraft.world.entity.projectile.FireworkRocketEntity.class,
+                p.getBoundingBox().inflate(5), rocket -> rocket.getOwner() == p);
+        h.assertTrue(rockets.size() == 1, "one native rocket spawned");
+        var booster = rockets.get(0);
+        booster.tick();
+        h.assertTrue(p.getDeltaMovement().dot(p.getLookAngle()) > 0.1, "native rocket pushes gliding player");
+        booster.discard();
+        h.succeed();
+    }
 }
-
-

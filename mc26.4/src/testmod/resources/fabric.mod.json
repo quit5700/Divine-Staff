@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "divine_staff_tests",
+  "version": "1.0.11-test3",
+  "environment": "server",
+  "entrypoints": {
+    "fabric-gametest": [
+      "cn.quit5700.divinestaff.VeilGameTests",
+      "cn.quit5700.divinestaff.YarnGameTests",
+      "cn.quit5700.divinestaff.FireworkGameTests",
+      "cn.quit5700.divinestaff.PetLocatorGameTests"
+    ]
+  }
+}

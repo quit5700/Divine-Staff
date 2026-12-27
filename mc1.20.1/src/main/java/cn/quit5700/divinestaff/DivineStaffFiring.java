@@ -1,6 +1,9 @@
 package cn.quit5700.divinestaff;
 
 import net.minecraft.network.chat.Component;
+import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.entity.EquipmentSlot;
+import net.minecraft.world.item.ElytraItem;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
@@ -65,6 +68,20 @@ public final class DivineStaffFiring {
             projectile = new ThrownPotion(level, player);
             ((ThrownPotion) projectile).setItem(template.copyWithCount(1));
         } else if (template.is(Items.FIREWORK_ROCKET)) {
+            ItemStack wings = player.getItemBySlot(EquipmentSlot.CHEST);
+            if (!player.onGround() && !player.isPassenger() && !player.isSpectator()
+                    && !player.isInWater() && !player.isInLava()
+                    && wings.is(Items.ELYTRA) && ElytraItem.isFlyEnabled(wings)) {
+                var booster = new FireworkRocketEntity(level, template.copyWithCount(1), player);
+                if (!level.addFreshEntity(booster)) return false;
+                if (player.getAbilities().flying) {
+                    player.getAbilities().flying = false;
+                    player.onUpdateAbilities();
+                }
+                player.removeEffect(MobEffects.LEVITATION);
+                if (!player.isFallFlying()) player.startFallFlying();
+                return true;
+            }
             FireworkRocketEntity rocket = new FireworkRocketEntity(level, template.copyWithCount(1),
                     player.getX(), player.getEyeY(), player.getZ(), true);
             rocket.setOwner(player);

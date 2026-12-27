@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RC",
+    "S ",
+    "S "
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "S": "minecraft:string",
+    "C": "minecraft:diamond"
+  },
+  "result": {
+    "id": "divine_staff:cyan_yarn",
+    "count": 1
+  }
+}

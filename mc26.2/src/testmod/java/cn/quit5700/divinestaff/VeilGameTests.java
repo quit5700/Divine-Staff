@@ -19,7 +19,7 @@ public class VeilGameTests {
     @GameTest public void optionalQuickBuildPage(GameTestHelper h) {
         boolean loaded=net.fabricmc.loader.api.FabricLoader.getInstance().isModLoaded("quick_build");
         boolean integrated=QuickBuildPageCompat.register("divine_staff",100,"tools",java.util.List.of(
-            "divine_staff:divine_staff","divine_staff:veil_chestplate","divine_staff:red_yarn","divine_staff:orange_yarn","divine_staff:white_yarn","divine_staff:yellow_yarn","divine_staff:green_yarn","divine_staff:blue_yarn","divine_staff:cyan_yarn"));
+            "divine_staff:divine_staff","divine_staff:veil_chestplate","divine_staff:red_yarn","divine_staff:orange_yarn","divine_staff:white_yarn","divine_staff:yellow_yarn","divine_staff:green_yarn","divine_staff:blue_yarn","divine_staff:cyan_yarn","divine_staff:pet_locator"));
         h.assertValueEqual(integrated,loaded,"optional integration presence");
         if (loaded) {
             try {
@@ -27,7 +27,7 @@ public class VeilGameTests {
                 java.util.List<Item> listed=new java.util.ArrayList<>();
                 api.getMethod("appendTo",java.util.List.class,java.util.function.Consumer.class)
                     .invoke(null,java.util.List.of(),(java.util.function.Consumer<Item>)listed::add);
-                h.assertValueEqual(listed,java.util.stream.Stream.concat(java.util.stream.Stream.of(DivineStaffMod.DIVINE_STAFF,VeilArmor.CHESTPLATE),RedYarn.ITEMS.stream()).toList(),"real page contents and order");
+                h.assertValueEqual(listed,java.util.stream.Stream.concat(java.util.stream.Stream.of(DivineStaffMod.DIVINE_STAFF,VeilArmor.CHESTPLATE),java.util.stream.Stream.concat(RedYarn.ITEMS.stream(),java.util.stream.Stream.of(DivineStaffMod.PET_LOCATOR))).toList(),"real page contents and order");
                 java.util.List<Item> duplicate=new java.util.ArrayList<>();
                 api.getMethod("appendTo",java.util.List.class,java.util.function.Consumer.class)
                     .invoke(null,java.util.List.of(DivineStaffMod.DIVINE_STAFF),(java.util.function.Consumer<Item>)duplicate::add);
@@ -45,10 +45,10 @@ public class VeilGameTests {
                 var all=(java.util.List<?>)api.getMethod("entries").invoke(null);
                 var ours=new java.util.ArrayList<Object>();
                 for(Object e:all) if(e.getClass().getMethod("modId").invoke(e).equals("divine_staff")) ours.add(e);
-                h.assertValueEqual(ours.size(),9,"both created items have help");
+                h.assertValueEqual(ours.size(),10,"both created items have help");
                 for(int i=0;i<ours.size();i++) {
                     Object e=ours.get(i);Class<?> c=e.getClass();
-                    String entry=i==0?"divine_staff":i==1?"veil_chestplate":YarnColor.at(i-2).itemId();
+                    String entry=i==0?"divine_staff":i==1?"veil_chestplate":i==9?"pet_locator":YarnColor.at(i-2).itemId();
                     h.assertValueEqual(c.getMethod("entryId").invoke(e),entry,"entry order");
                     h.assertValueEqual(c.getMethod("iconItemId").invoke(e),"divine_staff:"+entry,"correct icon");
                     h.assertValueEqual(((java.util.List<?>)c.getMethod("pages").invoke(e)).size(),2,"two help pages");
@@ -160,5 +160,42 @@ public class VeilGameTests {
         dragon.getPhaseManager().getPhase(EnderDragonPhase.STRAFE_PLAYER).setTarget(p);
         h.assertTrue(dragon.getPhaseManager().getCurrentPhase().getPhase()==EnderDragonPhase.HOLDING_PATTERN,"dragon strafing rejected");
         p.discard();h.succeed();
+    }
+
+    @GameTest
+    public void staffFireworkStartsGlidingFromAirAndHover(GameTestHelper h) {
+        var connected = h.makeMockServerPlayerInLevel();
+        var p = (net.minecraft.server.level.ServerPlayer) h.makeMockServerPlayer(GameType.SURVIVAL);
+        p.connection = connected.connection;
+        p.setPos(h.absoluteVec(new net.minecraft.world.phys.Vec3(1.5, 12, 1.5)));
+        p.setOnGround(false);
+        p.setItemSlot(EquipmentSlot.CHEST, new ItemStack(Items.ELYTRA));
+        var rocketItem = new ItemStack(Items.FIREWORK_ROCKET);
+        var staff = new ItemStack(DivineStaffMod.DIVINE_STAFF);
+        h.assertTrue(DivineStaffData.lockTemplate(staff, 0, rocketItem), "template saved");
+        p.setItemSlot(EquipmentSlot.MAINHAND, staff);
+        p.getAbilities().mayfly = true;
+        p.getAbilities().flying = true;
+        var levitation = net.minecraft.world.effect.MobEffects.LEVITATION;
+        p.addEffect(new net.minecraft.world.effect.MobEffectInstance(levitation, 100));
+        DivineStaffFiring.fire(p, 1);
+        h.assertTrue(!p.isFallFlying() && p.getAbilities().flying && p.hasEffect(levitation),
+                "missing ammunition preserves flight state and effect");
+        p.getInventory().setItem(1, rocketItem.copy());
+        p.setDeltaMovement(net.minecraft.world.phys.Vec3.ZERO);
+        DivineStaffFiring.fire(p, 1);
+        h.assertTrue(p.isFallFlying(), "airborne shot starts gliding");
+        h.assertTrue(!p.getAbilities().flying && p.getAbilities().mayfly, "hover ends, flight permission remains");
+        h.assertTrue(!p.hasEffect(levitation), "levitation removed on successful boost");
+        h.assertTrue(p.getInventory().getItem(1).isEmpty(), "matching ammunition consumed");
+        var rockets = h.getLevel().getEntitiesOfClass(
+                net.minecraft.world.entity.projectile.FireworkRocketEntity.class,
+                p.getBoundingBox().inflate(5), rocket -> rocket.getOwner() == p);
+        h.assertTrue(rockets.size() == 1, "one native rocket spawned");
+        var booster = rockets.get(0);
+        booster.tick();
+        h.assertTrue(p.getDeltaMovement().dot(p.getLookAngle()) > 0.1, "native rocket pushes gliding player");
+        booster.discard();
+        h.succeed();
     }
 }

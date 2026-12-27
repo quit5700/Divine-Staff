@@ -1,0 +1,18 @@
+{
+  "minecraft": "1.21.1",
+  "version": "1.0.11",
+  "accepted_test": "1.0.11-test4",
+  "user_accepted": true,
+  "unit": 57,
+  "native": 17,
+  "production_members_equal": 138,
+  "icon_matches": true,
+  "sha256": "9e72e6e7793a52f8d02b72dbc4a71a3ffb5bfa6415edde0eb573ad0dae1f1a23",
+  "dependencies": {
+    "java_version": "21",
+    "loader_version": "0.19.3",
+    "fabric_version": "0.116.14+1.21.1",
+    "loom_version": "1.7.4",
+    "yarn_mappings": "mojang-official"
+  }
+}

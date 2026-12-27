@@ -8,9 +8,11 @@
     "VeilTargetingMixin",
     "VeilWardenMixin",
     "VeilWitherMixin",
-    "VeilDragonMixin"
+    "VeilDragonMixin",
+    "PetLocatorDeathMixin"
   ],
   "injectors": {
     "defaultRequire": 1
-  }
+  },
+  "client": []
 }
